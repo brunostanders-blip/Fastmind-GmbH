@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amy: Education and Culture Signals, 30 November 2026</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --color-bg: #F1F3F5; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+  --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+  --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280; --color-focus: #005FCC;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --color-bg: #111827; --color-surface: #1F2937; --color-text: #F3F4F6; --color-muted: #D1D5DB;
+    --color-border: #64748B; --color-heading: #ff9b55; --color-divider: #4da3ff;
+    --color-card-accent: #4da3ff; --color-card-accent-soft: rgba(77, 163, 255, 0.14); --color-missing: #9CA3AF; --color-focus: #93c5fd;
+  }
+}
+html[data-theme="light"] {
+  color-scheme: light;
+  --color-bg: #F1F3F5; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+  --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+  --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280; --color-focus: #005FCC;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #111827; --color-surface: #1F2937; --color-text: #F3F4F6; --color-muted: #D1D5DB;
+  --color-border: #64748B; --color-heading: #ff9b55; --color-divider: #4da3ff;
+  --color-card-accent: #4da3ff; --color-card-accent-soft: rgba(77, 163, 255, 0.14); --color-missing: #9CA3AF; --color-focus: #93c5fd;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--color-bg); color: var(--color-text); line-height: 1.5; }
+header { padding: 2rem 2rem 1rem; text-align: center; }
+h1, h2, .card-title { color: var(--color-heading); }
+h1 { margin: 0 0 0.4rem; font-size: 1.9rem; letter-spacing: -0.01em; }
+header p.subtitle { margin: 0; color: var(--color-muted); }
+.theme-switcher { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; }
+.theme-switcher button { border: 1px solid var(--color-border); border-radius: 999px; padding: 0.4rem 0.9rem; background: var(--color-surface); color: var(--color-text); font-size: 0.85rem; cursor: pointer; }
+.theme-switcher button[aria-pressed="true"] { border-color: var(--color-divider); box-shadow: inset 0 0 0 1px var(--color-divider); color: var(--color-heading); }
+.theme-switcher button:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+main { max-width: 900px; margin: 0 auto; padding: 1.5rem 2rem 3rem; }
+.divider { border: none; border-top: 2px solid var(--color-divider); margin: 0 0 1.5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+.card { display: flex; gap: 0.9rem; align-items: flex-start; background: var(--color-surface); border: 1px solid var(--color-border); border-left: 5px solid transparent; border-radius: 10px; padding: 1.1rem 1.25rem; text-decoration: none; color: var(--color-text); transition: box-shadow 0.15s ease, transform 0.15s ease; }
+.card.active { border-left-color: var(--color-card-accent); }
+.card.active:hover, .card.active:focus-visible { box-shadow: 0 4px 16px var(--color-card-accent-soft); transform: translateY(-2px); }
+.card.active:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.card-bar { flex: none; width: 0.5rem; align-self: stretch; border-radius: 4px; background: var(--color-card-accent); }
+.card.placeholder { cursor: default; opacity: 0.75; }
+.card.placeholder .card-bar { background: var(--color-missing); opacity: 0.4; }
+.card-body { flex: 1; min-width: 0; }
+.card-title { margin: 0 0 0.35rem; font-size: 1.05rem; font-weight: 700; }
+.card p { margin: 0; font-size: 0.88rem; color: var(--color-muted); }
+.tag { display: inline-block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.15rem 0.55rem; border-radius: 999px; background: var(--color-card-accent-soft); color: var(--color-card-accent); margin-bottom: 0.6rem; font-weight: 700; }
+.card.placeholder .tag { background: transparent; border: 1px dashed var(--color-border); color: var(--color-missing); }
+a.back { display: inline-block; margin-bottom: 1.5rem; color: var(--color-heading); text-decoration: none; font-size: 0.9rem; }
+a.back:hover { text-decoration: underline; }
+section.list h2 { font-size: 1.15rem; margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--color-border); padding-bottom: 0.4rem; }
+.portal { background: var(--color-surface); border: 1px solid var(--color-border); border-left: 4px solid var(--color-card-accent); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 0.75rem; }
+.portal a { color: var(--color-heading); font-weight: 600; text-decoration: none; }
+.portal a:hover { text-decoration: underline; }
+.portal p { margin: 0.35rem 0 0; font-size: 0.9rem; color: var(--color-text); }
+.note { font-size: 0.85rem; color: var(--color-muted); background: var(--color-card-accent-soft); border-radius: 8px; padding: 0.75rem 1rem; margin: 1.5rem 0; }
+.note strong { color: var(--color-text); }
+.table-wrap { overflow-x: auto; border: 1px solid var(--color-border); border-radius: 8px; margin-bottom: 1.5rem; }
+table.tracking { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+table.tracking caption { text-align: left; font-size: 0.78rem; color: var(--color-muted); padding: 0.6rem 1rem 0; }
+table.tracking th, table.tracking td { padding: 0.6rem 0.9rem; text-align: left; border-bottom: 1px solid var(--color-border); white-space: nowrap; }
+table.tracking thead th { background: var(--color-card-accent-soft); color: var(--color-heading); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.03em; }
+table.tracking tbody tr:last-child td { border-bottom: none; }
+table.tracking td.num { text-align: right; font-variant-numeric: tabular-nums; }
+table.tracking td.empty { color: var(--color-missing); font-style: italic; }
+table.tracking a { color: var(--color-heading); font-weight: 600; text-decoration: none; }
+table.tracking a:hover { text-decoration: underline; }
+.user-label { font-weight: 400; color: var(--color-muted); font-size: 0.6em; }
+.user-field { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; margin: .5rem 0; }
+.user-field input { padding: .35rem .5rem; border: 1px solid var(--color-border); border-radius: 6px; background: var(--color-surface); color: var(--color-text); }
+.user-field button { padding: .35rem .75rem; border: 1px solid var(--color-border); border-radius: 6px; background: var(--color-surface); color: var(--color-text); cursor: pointer; }
+details { background: var(--color-surface); border: 1px solid var(--color-border); border-left: 4px solid var(--color-card-accent); border-radius: 8px; padding: 0.6rem 1rem; margin: 0.75rem 0 1rem; font-size: 0.9rem; }
+details summary { cursor: pointer; color: var(--color-heading); font-weight: 600; }
+details summary:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+details[open] summary { margin-bottom: 0.5rem; }
+details .table-wrap { margin-bottom: 0.75rem; }
+footer { text-align: center; color: var(--color-muted); font-size: 0.8rem; padding: 2rem 0 1rem; }
+footer code { background: var(--color-card-accent-soft); padding: 0.1rem 0.35rem; border-radius: 4px; }
+@media print {
+  :root, :root:not([data-theme]), html[data-theme="light"], html[data-theme="dark"] {
+    color-scheme: light;
+    --color-bg: #FFFFFF; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+    --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+    --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280;
+  }
+  .theme-switcher { display: none !important; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Amy: Education and Culture Signals, 30 November 2026</h1>
+<p class="subtitle">New developments in education and culture between China and the DACH region, with sources.</p>
+<div class="theme-switcher" role="group" aria-label="Display mode">
+<button type="button" data-theme-choice="light" aria-pressed="false">Light mode</button>
+<button type="button" data-theme-choice="dark" aria-pressed="false">Dark mode</button>
+</div>
+</header>
+<main>
+<hr class="divider">
+<p><strong>Fields watched:</strong> Education (vocational training between China and Germany) and Education (university cooperation with China)</p>
+<p><strong>Key finding:</strong> The German federal government now funds China competence in vocational training through a dedicated funding call. A Thuringian training provider has opened a training and examination centre in China, and a Bavarian university is starting a semester exchange with Nanjing. Nothing new was found today on culture, Guanxi, Mianzi or new acquisitions.</p>
+<div class="note"><strong>Context note:</strong> statements about Amy's positioning come from the document "Fastmind Dual-Gateway", not from our own research.</div>
+
+<section class="list">
+<h2>Education and Culture Signals</h2>
+<p><strong>1. Federal government launches funding call "China competence in vocational training"</strong> (<a href="https://www.govet.international/de/9907.php">GOVET, as of 17 Nov 2026</a>)</p>
+<ul>
+<li><strong>New:</strong> On 29 Oct 2026 the Federal Education Ministry (BMBFSFJ) published the framework announcement InternationalVET and, as its first funding call, support for China competence in vocational training (<a href="https://www.govet.international/de/9907.php">GOVET</a>).</li>
+<li><strong>Information:</strong> iMOVE presented the aims and process in a video conference on 11 Nov 2026 (<a href="https://www.imove-germany.de/de/china.htm">iMOVE China</a>).</li>
+<li><strong>Open:</strong> the pages read do not state the application deadline or who may apply.</li>
+<li><strong>Relevance:</strong> vocational schools, chambers and training providers receive funding to build China competence. This is exactly what Amy offers with bilingual training and support.</li>
+<li><strong>Action:</strong> offer Amy as a partner for content, contacts in China and cultural preparation to training providers and vocational schools in NRW that are preparing an application.</li>
+<li><strong>Strategic question:</strong> yes</li>
+<li><strong>Source:</strong> <a href="https://www.govet.international/de/9907.php">GOVET (as of 17 Nov 2026)</a> and <a href="https://www.imove-germany.de/de/china.htm">iMOVE China (news of 29 Oct 2026)</a></li>
+</ul>
+<p><strong>2. ERFURT Bildungszentrum opens a training and examination centre in Changzhou</strong> (<a href="https://ebz-verbund.de/neuigkeiten/neue-perspektiven-fur-die-internationale-zusammenarbeit-und-berufliche-bildung-erfurt-bildungszentrum-setzt-wichtige-meilensteine-in-der-internationalen-zusammenarbeit/">ebz-verbund.de, trip 12 to 22 Oct 2026</a>)</p>
+<ul>
+<li><strong>New:</strong> A Thuringian delegation opened a high-tech training and examination centre in Changzhou and started the first cooperation class of a model school in Xuzhou.</li>
+<li><strong>Further steps:</strong> a mechatronics cooperation was agreed in Yiwu, and talks on dual training in technical trades took place with Pingdu Technician College.</li>
+<li><strong>Limit:</strong> the source only describes training in China; placing apprentices in Germany is not mentioned.</li>
+<li><strong>Relevance:</strong> German training standards are anchored directly in Chinese vocational schools. Graduates of these classes are a possible talent pool for DACH companies.</li>
+<li><strong>Action:</strong> offer the training provider to build a route to Germany for graduates of the cooperation classes, with language preparation, arrival and in-company support.</li>
+<li><strong>Strategic question:</strong> yes</li>
+<li><strong>Source:</strong> <a href="https://ebz-verbund.de/neuigkeiten/neue-perspektiven-fur-die-internationale-zusammenarbeit-und-berufliche-bildung-erfurt-bildungszentrum-setzt-wichtige-meilensteine-in-der-internationalen-zusammenarbeit/">ebz-verbund.de (undated, trip 12 to 22 Oct 2026)</a></li>
+</ul>
+<p><strong>3. TH Rosenheim and Nanjing Forestry University agree a student exchange</strong> (<a href="https://www.moebelfertigung.com/news/partnerschaft-mit-chinesischer-universitaet-eroeffnet-neue-perspektiven">moebelfertigung.com, 1 Oct 2026</a>)</p>
+<ul>
+<li><strong>New:</strong> both universities signed a memorandum of understanding and an agreement for one-semester exchanges, starting with wood technology.</li>
+<li><strong>Setting:</strong> joint projects are to follow in the coming months; no double degree is mentioned.</li>
+<li><strong>Relevance:</strong> students from Nanjing come to Upper Bavaria for one semester. Short stays need a quick arrival, which matches Amy's local support.</li>
+<li><strong>Action:</strong> offer the International Office a compact arrival package for the semester guests from Nanjing.</li>
+<li><strong>Strategic question:</strong> yes</li>
+<li><strong>Source:</strong> <a href="https://www.moebelfertigung.com/news/partnerschaft-mit-chinesischer-universitaet-eroeffnet-neue-perspektiven">moebelfertigung.com (1 Oct 2026)</a></li>
+</ul>
+<p><strong>Known since 16.09.:</strong> The network conference "School exchange with China and Taiwan in geopolitically turbulent times" runs from 30 Nov to 2 Dec 2026 in Berlin (<a href="https://bildungsnetzwerk-china.de/">Bildungsnetzwerk China</a>).</p>
+</section>
+
+<section class="list">
+<h2>Bridge-building and Cooperation Opportunities</h2>
+<ul>
+<li><strong>Vocational training:</strong> the federal government funds China competence in vocational training (<a href="https://www.govet.international/de/9907.php">GOVET</a>).</li>
+<li><strong>Training in China:</strong> a Thuringian provider trains to the German model in Changzhou and Xuzhou (<a href="https://ebz-verbund.de/neuigkeiten/neue-perspektiven-fur-die-internationale-zusammenarbeit-und-berufliche-bildung-erfurt-bildungszentrum-setzt-wichtige-meilensteine-in-der-internationalen-zusammenarbeit/">ebz-verbund.de</a>).</li>
+<li><strong>Universities:</strong> Rosenheim and Nanjing exchange students (<a href="https://www.moebelfertigung.com/news/partnerschaft-mit-chinesischer-universitaet-eroeffnet-neue-perspektiven">moebelfertigung.com</a>).</li>
+<li><strong>School partnerships:</strong> no new evidence today.</li>
+<li><strong>Guanxi and Mianzi:</strong> no new evidence today.</li>
+<li><strong>Post-merger integration:</strong> no new evidence today; no new acquisition by a Chinese buyer in DACH was found.</li>
+</ul>
+</section>
+
+<section class="list">
+<h2>Business Field Check</h2>
+<div class="table-wrap">
+<table class="tracking">
+<thead><tr><th>Sector</th><th>Market opportunity in DACH</th><th>Market challenge</th><th>The Fastmind lever</th></tr></thead>
+<tbody>
+<tr><td><strong>Education</strong></td><td><strong>confirmed:</strong> the federal government funds China competence in vocational training. <a href="https://www.govet.international/de/9907.php">GOVET</a></td><td class="empty">no new evidence</td><td><strong>adjusted:</strong> training providers train in China themselves; the lever lies in the route to DACH. <a href="https://ebz-verbund.de/neuigkeiten/neue-perspektiven-fur-die-internationale-zusammenarbeit-und-berufliche-bildung-erfurt-bildungszentrum-setzt-wichtige-meilensteine-in-der-internationalen-zusammenarbeit/">EBZ</a></td></tr>
+<tr><td><strong>Culture</strong></td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="list">
+<h2>Customer Outreach Ideas</h2>
+<ol>
+<li><strong>Applicants under the funding call:</strong> vocational schools and training providers applying for China competence need content and contacts in China. Amy offers herself as a project partner with bilingual training and support.</li>
+<li><strong>Training providers with classes in China:</strong> ERFURT Bildungszentrum trains in Changzhou and Xuzhou. Amy offers to prepare graduates for the route to Germany and to support them here.</li>
+<li><strong>Universities with a semester exchange:</strong> TH Rosenheim receives students from Nanjing. Amy offers a fixed arrival package for short stays.</li>
+</ol>
+</section>
+
+<section class="list">
+<h2>Strategic Question</h2>
+<p>For vocational training with China, the federal government relies on China competence among staff in schools, chambers and training providers (<a href="https://www.govet.international/de/9907.php">GOVET</a>). Sought after are talents in technical trades such as mechatronics trained to German standards in China (<a href="https://ebz-verbund.de/neuigkeiten/neue-perspektiven-fur-die-internationale-zusammenarbeit-und-berufliche-bildung-erfurt-bildungszentrum-setzt-wichtige-meilensteine-in-der-internationalen-zusammenarbeit/">ebz-verbund.de</a>), and students in subjects such as wood technology (<a href="https://www.moebelfertigung.com/news/partnerschaft-mit-chinesischer-universitaet-eroeffnet-neue-perspektiven">moebelfertigung.com</a>). Which cultural profiles companies are looking for is not answered by today's sources.</p>
+</section>
+
+<section class="list">
+<h2>Recommendations for Jan</h2>
+<ul>
+<li>Recommendation: obtain the funding call "China competence in vocational training" with its deadline and eligibility, and offer Amy as a project partner to vocational schools in NRW, because the funding can pay for exactly her service.</li>
+<li>Recommendation: approach ERFURT Bildungszentrum about a route to Germany for graduates of the cooperation classes, because the classes in China are only just starting.</li>
+<li>Recommendation: offer TH Rosenheim an arrival package for semester guests from Nanjing, because the exchange is newly agreed and no support is mentioned yet.</li>
+</ul>
+</section>
+
+<footer>Amy: Education and Culture Signals · As of 30.11.2026</footer>
+</main>
+<script>
+(() => {
+  const root = document.documentElement;
+  const buttons = [...document.querySelectorAll('[data-theme-choice]')];
+  const systemPreference = window.matchMedia('(prefers-color-scheme: dark)');
+  let userChoice = null;
+  const updateButtons = () => {
+    buttons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(userChoice !== null && button.dataset.themeChoice === userChoice));
+    });
+  };
+  const applyUserChoice = (theme) => { userChoice = theme; root.dataset.theme = theme; updateButtons(); };
+  buttons.forEach((button) => { button.addEventListener('click', () => applyUserChoice(button.dataset.themeChoice)); });
+  systemPreference.addEventListener('change', () => { if (userChoice === null) root.removeAttribute('data-theme'); });
+  root.removeAttribute('data-theme');
+  updateButtons();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fastmind Hanna Signals, 30.11.2026</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --color-bg: #F1F3F5; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+  --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+  --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280; --color-focus: #005FCC;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --color-bg: #111827; --color-surface: #1F2937; --color-text: #F3F4F6; --color-muted: #D1D5DB;
+    --color-border: #64748B; --color-heading: #ff9b55; --color-divider: #4da3ff;
+    --color-card-accent: #4da3ff; --color-card-accent-soft: rgba(77, 163, 255, 0.14); --color-missing: #9CA3AF; --color-focus: #93c5fd;
+  }
+}
+html[data-theme="light"] {
+  color-scheme: light;
+  --color-bg: #F1F3F5; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+  --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+  --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280; --color-focus: #005FCC;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #111827; --color-surface: #1F2937; --color-text: #F3F4F6; --color-muted: #D1D5DB;
+  --color-border: #64748B; --color-heading: #ff9b55; --color-divider: #4da3ff;
+  --color-card-accent: #4da3ff; --color-card-accent-soft: rgba(77, 163, 255, 0.14); --color-missing: #9CA3AF; --color-focus: #93c5fd;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--color-bg); color: var(--color-text); line-height: 1.5; }
+header { padding: 2rem 2rem 1rem; text-align: center; }
+h1, h2, .card-title { color: var(--color-heading); }
+h1 { margin: 0 0 0.4rem; font-size: 1.9rem; letter-spacing: -0.01em; }
+header p.subtitle { margin: 0; color: var(--color-muted); }
+.theme-switcher { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; }
+.theme-switcher button { border: 1px solid var(--color-border); border-radius: 999px; padding: 0.4rem 0.9rem; background: var(--color-surface); color: var(--color-text); font-size: 0.85rem; cursor: pointer; }
+.theme-switcher button[aria-pressed="true"] { border-color: var(--color-divider); box-shadow: inset 0 0 0 1px var(--color-divider); color: var(--color-heading); }
+.theme-switcher button:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+main { max-width: 900px; margin: 0 auto; padding: 1.5rem 2rem 3rem; }
+.divider { border: none; border-top: 2px solid var(--color-divider); margin: 0 0 1.5rem; }
+section.list h2 { font-size: 1.15rem; margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--color-border); padding-bottom: 0.4rem; }
+.portal { background: var(--color-surface); border: 1px solid var(--color-border); border-left: 4px solid var(--color-card-accent); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 0.75rem; }
+.portal a { color: var(--color-heading); font-weight: 600; text-decoration: none; }
+.portal a:hover { text-decoration: underline; }
+.portal p { margin: 0.35rem 0 0; font-size: 0.9rem; color: var(--color-text); }
+.note { font-size: 0.85rem; color: var(--color-muted); background: var(--color-card-accent-soft); border-radius: 8px; padding: 0.75rem 1rem; margin: 1.5rem 0; }
+.note strong { color: var(--color-text); }
+.table-wrap { overflow-x: auto; border: 1px solid var(--color-border); border-radius: 8px; margin-bottom: 1.5rem; }
+table.tracking { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+table.tracking th, table.tracking td { padding: 0.6rem 0.9rem; text-align: left; border-bottom: 1px solid var(--color-border); white-space: nowrap; }
+table.tracking thead th { background: var(--color-card-accent-soft); color: var(--color-heading); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.03em; }
+table.tracking tbody tr:last-child td { border-bottom: none; }
+table.tracking td.empty { color: var(--color-missing); font-style: italic; }
+table.tracking a { color: var(--color-heading); font-weight: 600; text-decoration: none; }
+table.tracking a:hover { text-decoration: underline; }
+footer { text-align: center; color: var(--color-muted); font-size: 0.8rem; padding: 2rem 0 1rem; }
+@media print {
+  :root, :root:not([data-theme]), html[data-theme="light"], html[data-theme="dark"] {
+    color-scheme: light;
+    --color-bg: #FFFFFF; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+    --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+    --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280;
+  }
+  .theme-switcher { display: none !important; }
+}
+.portal ul, section.list ul { margin: 0.4rem 0 0; padding-left: 1.2rem; font-size: 0.9rem; }
+.portal h3 { margin: 0; font-size: 1.05rem; color: var(--color-heading); }
+section.list h3 { font-size: 1rem; margin: 1.25rem 0 0.5rem; color: var(--color-heading); }
+section.list a, .note a { color: var(--color-heading); word-break: break-word; }
+table.tracking td { white-space: normal; vertical-align: top; min-width: 9rem; }
+</style>
+</head>
+<body>
+<header>
+<h1>Fastmind Hanna Signals, 30.11.2026</h1>
+<p class="subtitle">For Jan. Signals of the past days on Hanna's three products: robotics, SKTEC polymer fibres for concrete and Beite agitators and aerators for wastewater plants, plus the textile side field.</p>
+<div class="theme-switcher" role="group" aria-label="Display mode">
+<button type="button" data-theme-choice="light" aria-pressed="false">Light mode</button>
+<button type="button" data-theme-choice="dark" aria-pressed="false">Dark mode</button>
+</div>
+</header>
+<main>
+<hr class="divider">
+
+<div class="note">
+<p><strong>Today:</strong> Two new municipal tenders for Beite: Treuen (Vogtland) with a new blower station and four new agitators (deadline 12.01.2027) and Merkendorf (Bavaria) with agitators, aerators and blowers (deadline 03.12.2026).</p>
+<p><strong>Other fields:</strong> For robotics, SKTEC and textiles only the status of known topics.</p>
+<p><strong>Context:</strong> Hanna's products and the positioning (China market access, regulation as a market door) are context from the "Fastmind Dual-Gateway" document. Everything else is publicly researched market knowledge with a source.</p>
+</div>
+
+<section class="list">
+<h2>Market signals</h2>
+
+<h3>Robotics</h3>
+<p>Sources checked, no new finding today.</p>
+<ul>
+<li><strong>Checked without finding:</strong> Chinese cobot launches at SPS Nuremberg (24 to 26.11.2026) and new sales partners of Unitree, AgiBot or UBTECH in Germany.</li>
+<li><strong>SPS:</strong> The fair reports name no Chinese cobot launches (<a href="https://www.ingenieur.de/sps-2026-automatisierung-auf-auf-wachstumkurs-595cb301-051d-4d8f-a1c9-67c55d9aef32/">ingenieur.de</a>).</li>
+</ul>
+
+<h3>SKTEC fibres for concrete</h3>
+<p>Sources checked, no new finding today.</p>
+<ul>
+<li><strong>Status of approvals (known since 28.10.):</strong> The latest approval for concrete with polymer fibres (Sika Crackstop, Z-3.73-2179 of 16.03.2026) still requires CE marking of the fibre under DIN EN 14889-2, assessed under system 1 (<a href="https://www.dibt.de/pdf_storage/2026/Z-3.73-2179(1.3.73-21!26).pdf">DIBt</a>).</li>
+<li><strong>Checked without finding:</strong> new approvals and tunnel or precast projects with polymer macro fibres in DACH; the hits are older research and approvals.</li>
+</ul>
+
+<h3>Beite wastewater technology</h3>
+<div class="portal">
+<h3>1. Treuen wastewater plant (Zweckverband Wasser und Abwasser Vogtland): new blower station and four new agitators</h3>
+<ul>
+<li><strong>New:</strong> The tender covers a new blower station with two screw blowers of 30 kW each (1,103 Nm³/h at 700 mbar) in a container (<a href="https://tendigo.de/ausschreibung/klaeranlage-treuen-neubau-geblaesestation-los-1-ersatzneubau-568cb637a2">tendigo</a>).</li>
+<li><strong>Agitators and air:</strong> It adds the replacement of four agitators with 1,800 mm propellers and a new air line to the 232 existing diffusers (<a href="https://tendigo.de/ausschreibung/klaeranlage-treuen-neubau-geblaesestation-los-1-ersatzneubau-568cb637a2">tendigo</a>).</li>
+<li><strong>Deadline:</strong> Bids by 12.01.2027, 11:00; delivery of container and blowers from 03.05.2027, site work from 17.09. to 10.12.2027 (<a href="https://tendigo.de/ausschreibung/klaeranlage-treuen-neubau-geblaesestation-los-1-ersatzneubau-568cb637a2">tendigo</a>).</li>
+<li><strong>Alternative bids:</strong> allowed, only together with a main bid and with proof of equivalence (<a href="https://tendigo.de/ausschreibung/klaeranlage-treuen-neubau-geblaesestation-los-1-ersatzneubau-568cb637a2">tendigo</a>).</li>
+<li><strong>Gap:</strong> The summary names no award criteria or weighting; the original is on evergabe.de.</li>
+<li><strong>Relevance for Hanna (Beite):</strong> Agitators and aeration technology in a manageable lot, plus an open path for equivalent products.</li>
+<li><strong>Option:</strong> Offer bidders in Treuen Beite agitators with data sheet, CE documents and proof of equivalence for an alternative bid.</li>
+<li><strong>Strategic question:</strong> yes.</li>
+</ul>
+</div>
+<div class="portal">
+<h3>2. Merkendorf wastewater plant (Town of Merkendorf, Bavaria): mechanical equipment for 4,500 population equivalents</h3>
+<ul>
+<li><strong>New:</strong> The mechanical equipment covers two submersible agitators in the activated sludge basin and four in the sludge silo (Ex zone 1) (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-merkendorf-maschinentechnik-26a6db72f1">tendigo</a>).</li>
+<li><strong>Aeration:</strong> It adds 20 plate diffusers, 21 more for temporary aeration and three oil-free screw blowers of 15 kW each (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-merkendorf-maschinentechnik-26a6db72f1">tendigo</a>).</li>
+<li><strong>Deadline:</strong> Bids by 03.12.2026, 10:00; installation of the equipment from about 15.06.2027 to 29.07.2028 (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-merkendorf-maschinentechnik-26a6db72f1">tendigo</a>).</li>
+<li><strong>Award:</strong> The lowest price alone wins; alternative bids are allowed as surcharge or discount on a complete main bid (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-merkendorf-maschinentechnik-26a6db72f1">tendigo</a>).</li>
+<li><strong>Relevance for Hanna (Beite):</strong> A typical bundle of a small municipality: agitators, diffusers and blowers in one lot, decided on price.</li>
+<li><strong>Option:</strong> The deadline is too short for an own bid; approach the contractor after the award as a buyer of agitators and diffusers, because installation only starts in mid-2027.</li>
+<li><strong>Strategic question:</strong> yes.</li>
+</ul>
+</div>
+<p><strong>Status of known topics</strong></p>
+<ul>
+<li><strong>Gießen wastewater plant (known since 27.11.):</strong> membrane plate diffusers "or equivalent", deadline 12.01.2027 (<a href="https://tendigo.de/ausschreibung/optimierung-belueftung-biologie-bb2-ba-14-2-technische-fba4a25f92">tendigo</a>).</li>
+<li><strong>Roetgen (known since 16.11.):</strong> renewal of aeration including two agitators, deadline 15.12.2026 (<a href="https://tendigo.de/ausschreibung/modernisierung-der-belebungsbecken-der-klaeranlage-roetgen-a-ac2bc6e122">tendigo</a>).</li>
+<li><strong>KW Ohligs (known since 03.11.):</strong> membrane aeration for four basins, deadline 17.12.2026 (<a href="https://tendigo.de/ausschreibung/kw-ohligs-erneuerung-der-belueftung-belebung-1-emsr-3f89c8d695">tendigo</a>).</li>
+</ul>
+
+<h3>Textiles (side field)</h3>
+<p>Sources checked, no new finding today.</p>
+<ul>
+<li><strong>Para-aramid (known since 27.11.):</strong> China's case against para-aramid filament yarn from the EU is still open (<a href="https://www.mlex.com/mlex/articles/2547178">MLex</a>).</li>
+</ul>
+</section>
+
+<hr class="divider">
+
+<section class="list">
+<h2>Regulation and compliance update</h2>
+<ul>
+<li><strong>Machinery Regulation, standards:</strong> A first list of harmonised standards under the Machinery Regulation could not be found today; Swissmem expects it before the end of 2026 (<a href="https://www.swissmem.ch/de/wissen/aktualisierte-liste-der-harmonisierten-en-normen.html">Swissmem</a>).</li>
+<li><strong>Old standards list:</strong> Decision (EU) 2026/2015 repeals the list under the Machinery Directive as of 20.01.2027 (<a href="https://eur-lex.europa.eu/eli/dec_impl/2026/2015/oj?locale=de">EUR-Lex</a>).</li>
+<li><strong>Importers:</strong> Under Articles 13 and 14 of the Machinery Regulation, importers ensure conformity, documentation and CE (<a href="https://suqr.uni-wuppertal.de/fileadmin/site/suqr/Kolloquium/Kolloquium_Pr%C3%A4sentationen_Download/SS25/Vortrag_Kirsch_09_04_25-1.pdf">University of Wuppertal</a>).</li>
+<li><strong>EU MDR, LkSG, REACH:</strong> no new evidence.</li>
+</ul>
+</section>
+
+<hr class="divider">
+
+<section class="list">
+<h2>Business field check</h2>
+<div class="table-wrap">
+<table class="tracking">
+<thead><tr><th>Sector</th><th>Market opportunity in DACH</th><th>Market challenge</th><th>The Fastmind lever</th></tr></thead>
+<tbody>
+<tr><td>Green energy</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr>
+<tr><td>Emission reduction</td><td><strong>confirmed:</strong> Small municipalities also renew blowers and agitators (<a href="https://tendigo.de/ausschreibung/klaeranlage-treuen-neubau-geblaesestation-los-1-ersatzneubau-568cb637a2">tendigo</a>)</td><td><strong>adjusted:</strong> Bundled lot, price alone counts (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-merkendorf-maschinentechnik-26a6db72f1">tendigo</a>)</td><td class="empty">no new evidence</td></tr>
+<tr><td>Fibre innovation</td><td class="empty">no new evidence</td><td><strong>confirmed:</strong> Approval requires CE under EN 14889-2 (<a href="https://www.dibt.de/pdf_storage/2026/Z-3.73-2179(1.3.73-21!26).pdf">DIBt</a>)</td><td class="empty">no new evidence</td></tr>
+<tr><td>Pipeline systems</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr>
+<tr><td>Maritime technologies</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr>
+<tr><td>Medical devices</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<hr class="divider">
+
+<section class="list">
+<h2>Customer approach ideas</h2>
+<ul>
+<li><strong>"Agitator as alternative bid":</strong> Show bidders in Treuen how a Beite agitator with proof of equivalence makes their alternative bid cheaper.</li>
+<li><strong>"Small plant, whole package":</strong> Offer plant builders equipping small plants such as Merkendorf agitators and plate diffusers from one source as a price advantage.</li>
+<li><strong>"Importer from 20.01.2027":</strong> Use the importer duties under the Machinery Regulation as a talking point with DACH dealers of Chinese robots.</li>
+</ul>
+</section>
+
+<hr class="divider">
+
+<section class="list">
+<h2>Strategic question</h2>
+<ul>
+<li><strong>Wastewater, alternative bid:</strong> The economic route is the alternative bid of a German bidder, where the municipality admits equivalent products with proof (<a href="https://tendigo.de/ausschreibung/klaeranlage-treuen-neubau-geblaesestation-los-1-ersatzneubau-568cb637a2">tendigo Treuen</a>).</li>
+<li><strong>Wastewater, price:</strong> Where price alone decides, a low-cost product within a bundled lot counts (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-merkendorf-maschinentechnik-26a6db72f1">tendigo Merkendorf</a>).</li>
+<li><strong>Robotics:</strong> Approval becomes efficient when the manufacturer appoints an importer early who shares the conformity procedure and technical documentation (<a href="https://suqr.uni-wuppertal.de/fileadmin/site/suqr/Kolloquium/Kolloquium_Pr%C3%A4sentationen_Download/SS25/Vortrag_Kirsch_09_04_25-1.pdf">University of Wuppertal</a>).</li>
+<li><strong>Fibres:</strong> CE marking under EN 14889-2 is the precondition for the German approval for structural use (<a href="https://www.dibt.de/pdf_storage/2026/Z-3.73-2179(1.3.73-21!26).pdf">DIBt</a>).</li>
+</ul>
+</section>
+
+<hr class="divider">
+
+<section class="list">
+<h2>Recommendations for Jan</h2>
+<ul>
+<li>Recommendation: identify the bidders in Treuen via evergabe.de and offer them Beite agitators for an alternative bid, because enough time remains until 12.01.2027 and equivalent products are admitted.</li>
+<li>Recommendation: do not attempt an own bid in Merkendorf, but approach the contractor after the award, because the deadline ends on 03.12.2026 and installation only starts in mid-2027.</li>
+<li>Recommendation: watch for the first standards list under the Machinery Regulation in December and pass it to robotics contacts, because the 20.01.2027 date is seven weeks away.</li>
+</ul>
+</section>
+
+<hr class="divider">
+
+<section class="list">
+<h2>Sources read</h2>
+<ul>
+<li>ingenieur.de, konstruktionspraxis.vogel.de, euronews.com, robot-distribution.com</li>
+<li>dibt.de, trid.trb.org</li>
+<li>tendigo.de, ted.europa.eu</li>
+<li>mlex.com, globaltradealert.org</li>
+<li>swissmem.ch, eur-lex.europa.eu, suqr.uni-wuppertal.de, bundestag.de, health.ec.europa.eu</li>
+</ul>
+</section>
+
+<footer>Fastmind Hanna Signals · as of 30.11.2026</footer>
+</main>
+<script>
+(() => {
+  const root = document.documentElement;
+  const buttons = [...document.querySelectorAll('[data-theme-choice]')];
+  const systemPreference = window.matchMedia('(prefers-color-scheme: dark)');
+  let userChoice = null;
+  const updateButtons = () => {
+    buttons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(userChoice !== null && button.dataset.themeChoice === userChoice));
+    });
+  };
+  const applyUserChoice = (theme) => { userChoice = theme; root.dataset.theme = theme; updateButtons(); };
+  buttons.forEach((button) => { button.addEventListener('click', () => applyUserChoice(button.dataset.themeChoice)); });
+  systemPreference.addEventListener('change', () => { if (userChoice === null) root.removeAttribute('data-theme'); });
+  root.removeAttribute('data-theme');
+  updateButtons();
+})();
+</script>
+</body>
