@@ -543,12 +543,13 @@ f.addEventListener("submit",function(e){e.preventDefault();
 if(!f.reportValidity())return;
 var v=function(n){return (f.elements[n].value||"").trim();};
 var b=f.querySelector("button[type=submit]");b.disabled=true;msg.textContent=L().busy;
-fetch("https://formsubmit.co/ajax/info@fast-mind.com",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+var ac=("AbortController" in window)?new AbortController():null;var tm=setTimeout(function(){if(ac)ac.abort();},45000);
+fetch("https://formsubmit.co/ajax/info@fast-mind.com",{method:"POST",signal:ac?ac.signal:undefined,headers:{"Content-Type":"application/json",Accept:"application/json"},
 body:JSON.stringify({Name:v("name"),"E-Mail":v("email"),Telefon:v("phone"),Nachricht:v("message"),_subject:"Anfrage über die Fastmind-Website",_replyto:v("email"),_template:"table"})})
 .then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=="true")throw new Error(j.message||r.status);});})
 .then(function(){msg.textContent=L().ok;f.reset();})
 .catch(function(){msg.textContent=L().err;})
-.finally(function(){b.disabled=false;});});})();
+.finally(function(){clearTimeout(tm);b.disabled=false;});});})();
 </script>
 </body>
 </html>
