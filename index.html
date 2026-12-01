@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#003865">
+  <meta name="description" content="Fastmind GmbH begleitet internationale Projekte mit lokaler Expertise, verlässlichen Netzwerken und praktischer Umsetzung.">
+  <!-- Layout-Abweichung: Fastmind-Website im Fastmind-Look, Freigabe Bruno 2026-12-01 -->
+<link rel="icon" href="assets/bilder/fastmind-favicon-300x300.png">
+  <title>Fastmind GmbH | Aus Chancen werden langfristige Partnerschaften</title>
+  <style>
+    @font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url('assets/schrift/inter-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+    @font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url('assets/schrift/inter-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+    :root{--blue:#003865;--deep:#001d36;--mid:#052d50;--gold:#edbf71;--white:#f7f9fc;--muted:#c2d1df;--line:rgba(255,255,255,.17);--max:1200px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--deep);color:var(--white);font:400 16px/1.65 Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}h1,h2,h3,p{margin-top:0}h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:-.025em}h1{font-size:clamp(3.2rem,7.2vw,6.6rem);line-height:1.04;max-width:14ch;margin-bottom:1.5rem}h2{font-size:clamp(2.6rem,5vw,4.8rem);line-height:1.08;margin-bottom:1.5rem}h3{font-size:1.25rem;line-height:1.3}p{margin-bottom:1.1rem}.container{width:min(var(--max),calc(100% - 48px));margin-inline:auto}.eyebrow{display:block;color:var(--gold);font-size:.75rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1.3rem}.lead{font-size:clamp(1.18rem,2vw,1.55rem);line-height:1.5}.muted{color:var(--muted)}
+    .site-header{position:fixed;inset:0 0 auto;z-index:20;background:rgba(0,29,54,.88);border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}.header-inner{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:1.5rem}.brand{display:inline-flex;align-items:center;flex:none}.brand img{width:157px;height:auto;display:block}.nav-area{display:flex;align-items:center;gap:1.9rem}.nav-links{display:flex;align-items:center;gap:1.35rem}.nav-links a{font-size:.75rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;white-space:nowrap;transition:color .2s}.nav-links a:hover,.nav-links a:focus-visible{color:var(--gold)}.lang-switch{display:flex;align-items:center;gap:.18rem;border:1px solid var(--line);border-radius:999px;padding:.2rem}.lang-switch button{cursor:pointer;color:var(--white);background:transparent;border:0;border-radius:999px;min-height:34px;padding:0 .65rem;font-size:.75rem;font-weight:700}.lang-switch button[aria-pressed="true"]{background:var(--gold);color:var(--deep)}.menu-toggle{display:none;color:var(--white);background:none;border:1px solid var(--line);border-radius:8px;padding:.45rem .7rem;cursor:pointer}
+    .hero{position:relative;min-height:100svh;display:flex;align-items:center;isolation:isolate;padding:150px 0 95px;background:var(--deep)}.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url("assets/bilder/fastmind-hero-wald.jpg") center/cover no-repeat}.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(0,29,54,.92) 0%,rgba(0,56,101,.67) 56%,rgba(0,29,54,.46) 100%),linear-gradient(0deg,rgba(0,29,54,.65),transparent 50%)}.hero-copy{max-width:840px}.hero h1 span{color:var(--gold)}.hero-statement{font-size:clamp(1.3rem,2.6vw,2.1rem);font-weight:700;line-height:1.3;max-width:680px;margin-bottom:1rem}.hero-description{font-size:1.1rem;max-width:680px;color:#e3edf5}.actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:2rem}.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:.7rem 1.5rem;border:1px solid transparent;border-radius:999px;font-size:.92rem;font-weight:700;text-align:center;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--gold);color:var(--deep)}.btn-primary:hover{background:#f5d197}.btn-outline{border-color:rgba(255,255,255,.7);background:rgba(0,29,54,.18);color:var(--white)}.btn-outline:hover{background:rgba(255,255,255,.1)}
+    .section{padding:110px 0;scroll-margin-top:82px}.section-blue{background:var(--blue)}.section-deep{background:var(--deep)}.section-mid{background:linear-gradient(145deg,#052d50,#003865)}.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,7vw,7rem);align-items:start}.section-copy{font-size:1.1rem;color:#e3edf5}.section-copy p:last-child{margin-bottom:0}.values{margin-top:2rem;color:var(--gold);font-weight:700;font-size:1.1rem;letter-spacing:.035em}
+    .section-heading{max-width:800px;margin-bottom:2.5rem}.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.service{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:14px;padding:2rem;min-height:238px}.service-number{display:block;color:var(--gold);font-size:.75rem;font-weight:700;letter-spacing:.18em;margin-bottom:1.15rem}.service h3{font-size:1.45rem;margin-bottom:.35rem}.service .tagline{color:var(--gold);font-weight:600;margin-bottom:.8rem}.service p:last-child{color:var(--muted);margin-bottom:0}
+    .why-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}.why-item{padding:1.4rem 1.1rem 1.4rem 0;border-top:2px solid var(--gold)}.why-item h3{font-size:1.1rem;margin-bottom:.7rem}.why-item p{color:var(--muted);font-size:.95rem;margin-bottom:0}.project-panel{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end;border:1px solid var(--line);border-radius:16px;background:linear-gradient(130deg,rgba(255,255,255,.08),rgba(255,255,255,.02));padding:clamp(1.5rem,4vw,3.5rem)}.project-panel p{color:var(--muted);font-size:1.12rem}.project-words{display:flex;flex-wrap:wrap;gap:.65rem;align-self:center}.project-words span{border:1px solid var(--line);border-radius:999px;padding:.55rem .9rem;color:#e5edf5;font-size:.85rem}.news-line{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:2rem;align-items:center;padding-top:2rem}.news-line p{margin:0;max-width:650px;color:var(--muted)}.cta{background:linear-gradient(110deg,rgba(0,29,54,.95),rgba(0,56,101,.83)),url("assets/bilder/fastmind-kontakt-hintergrund.jpg") center/cover}.cta h2{max-width:900px}.cta .lead{max-width:750px;color:#e3edf5}.contact-address{display:inline-block;margin-top:1.6rem;color:var(--muted);border-bottom:1px solid var(--line)}.contact-address:hover{color:var(--white)}.footer{background:#001728;border-top:1px solid var(--line);padding:2rem 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}.footer a:hover{color:var(--white)}
+    :focus-visible{outline:3px solid var(--gold);outline-offset:3px}@media(max-width:1050px){.header-inner{min-height:76px}.menu-toggle{display:block}.nav-area{display:none;position:absolute;top:76px;left:0;right:0;background:#002c50;padding:1.4rem 24px 1.8rem;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav-area.open{display:flex}.nav-links{width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:0}.nav-links a{display:block;width:100%;padding:.7rem 0}}@media(max-width:760px){html{scroll-padding-top:76px}.container{width:min(var(--max),calc(100% - 36px))}.section{padding:78px 0}.split,.project-panel{grid-template-columns:1fr}.services{grid-template-columns:1fr}.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-line{align-items:flex-start;flex-direction:column}.brand img{width:135px}}@media(max-width:480px){.why-grid{grid-template-columns:1fr}.service{min-height:0;padding:1.5rem}.actions{align-items:stretch;flex-direction:column}.actions .btn{width:100%}.project-panel{padding:1.4rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+    /* Keep the original forest photograph unobscured. The corporate blue belongs to the UI. */
+    h1,h2{font-family:Inter,Arial,sans-serif;letter-spacing:-.045em}h1{font-weight:600;font-size:clamp(2.65rem,4.45vw,4.65rem);line-height:1.09;max-width:19ch}h2{font-weight:600;font-size:clamp(2.3rem,4vw,3.9rem);line-height:1.14}.hero{min-height:72svh;padding:132px 0 72px;background:url("assets/bilder/fastmind-hero-wald.jpg") center/cover no-repeat}.hero::before,.hero::after{display:none}.hero-copy{max-width:720px;text-shadow:0 2px 14px rgba(0,15,25,.65)}.hero-description{max-width:620px}.hero h1 span{color:var(--white)}.hero .btn{text-shadow:none}.site-header .header-inner{padding-right:10px}.nav-area{gap:1.5rem;padding-right:10px}.nav-links{gap:1.1rem}.lang-switch{flex:none;margin-left:.5rem}.brand img{width:150px}.brand-strip{padding:28px 0;background:var(--blue);border-top:1px solid rgba(255,255,255,.15);border-bottom:1px solid rgba(255,255,255,.15)}.brand-strip-inner{display:flex;justify-content:space-between;gap:2rem;align-items:center}.brand-strip strong{display:block;font-size:1rem}.brand-strip span{color:var(--muted);font-size:.94rem}.topic-section{padding-top:85px}.topic-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}.topic-card{position:relative;isolation:isolate;display:flex;align-items:end;width:100%;min-height:270px;text-align:left;color:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;background:var(--card-image) center/cover no-repeat;padding:0}.topic-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 15%,rgba(0,20,39,.86) 100%)}.topic-card:hover{transform:translateY(-3px)}.topic-card-content{padding:1.2rem}.topic-card small{display:block;color:var(--gold);font-size:.7rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin-bottom:.4rem}.topic-card h3{font-size:1.12rem;margin-bottom:.35rem}.topic-card p{font-size:.83rem;color:#e0e9f1;margin:0;line-height:1.4}.detail-modal{display:none;position:fixed;inset:0;z-index:50;background:rgba(0,15,29,.8);padding:24px;align-items:center;justify-content:center}.detail-modal.open{display:flex}.detail-dialog{position:relative;width:min(620px,100%);background:var(--blue);border:1px solid var(--line);border-radius:16px;box-shadow:0 25px 80px rgba(0,0,0,.45);overflow:hidden}.detail-image{height:210px;background:var(--card-image) center/cover no-repeat}.detail-body{padding:2rem}.detail-body h2{font-size:clamp(1.8rem,3vw,2.6rem)}.detail-body p{color:#dce8f3}.modal-close{position:absolute;top:12px;right:12px;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--deep);color:var(--white);font-size:1.5rem;cursor:pointer}.detail-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}@media(max-width:1180px){.menu-toggle{display:block}.nav-area{display:none;position:absolute;top:82px;left:0;right:0;background:#002c50;padding:1.5rem max(24px,calc((100vw - var(--max))/2)) 1.8rem;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav-area.open{display:flex}.nav-links{width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:0}.nav-links a{display:block;width:100%;padding:.7rem 0}.lang-switch{margin:.65rem 0 0}.site-header .header-inner{padding-right:0}}@media(max-width:900px){.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.hero{min-height:0;padding:118px 0 60px}.hero-copy{max-width:100%}.hero h1{font-size:clamp(2.45rem,8vw,3.7rem)}.brand-strip-inner{align-items:flex-start;flex-direction:column;gap:.5rem}.nav-area{top:76px}}@media(max-width:520px){.topic-grid{grid-template-columns:1fr}.topic-card{min-height:240px}.detail-body{padding:1.4rem}}
+    .nav-service{position:relative}.service-dropdown{display:none;position:absolute;top:100%;left:-16px;min-width:240px;padding:.65rem;background:#003865;border:1px solid var(--line);border-radius:10px;box-shadow:0 16px 35px rgba(0,0,0,.25)}.nav-service:hover .service-dropdown,.nav-service:focus-within .service-dropdown{display:grid}.service-dropdown a{font-size:.72rem;letter-spacing:0;text-transform:none;padding:.5rem .7rem;white-space:normal}@media(max-width:1180px){.nav-service{width:100%}.service-dropdown{display:grid;position:static;min-width:0;box-shadow:none;border:0;background:transparent;padding:0 0 .35rem 1rem}.service-dropdown a{color:var(--muted);padding:.35rem 0}}
+    .project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.project-grid .topic-card{cursor:default;min-height:300px;transform:none}.project-grid .topic-card-content{display:block;width:100%;padding:1.3rem;overflow-wrap:anywhere;hyphens:auto}.project-grid .topic-card h3{font-size:clamp(1.1rem,1.55vw,1.42rem);line-height:1.25;margin-bottom:.45rem}.project-grid .topic-card p{font-size:.88rem;line-height:1.4;max-width:32ch}.project-grid .topic-card::after{background:linear-gradient(180deg,rgba(0,18,35,.02) 5%,rgba(0,20,39,.88) 100%)}@media(max-width:900px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.project-grid{grid-template-columns:1fr}.project-grid .topic-card{min-height:250px}}
+    .project-grid .topic-card-content,.project-grid .topic-card h3,.project-grid .topic-card p{hyphens:none;word-break:normal;overflow-wrap:normal}
+    .hero .eyebrow{display:block;width:100%;text-align:center}.nav-tools{display:flex;align-items:center;gap:12px;flex:none}.header-cta{min-height:40px;padding:.45rem 1rem;font-size:.78rem;white-space:nowrap}.nav-area{gap:1.1rem}.lang-switch{margin-left:0}@media(max-width:1180px){.nav-tools{width:100%;justify-content:space-between;flex-wrap:wrap}.header-cta{margin-top:.65rem}}@media(max-width:420px){.nav-tools{align-items:flex-start;flex-direction:column}}
+
+    /* Fastmind Update 2026-11: Schrift, Leistungen, Projekte, News, Detailansichten, Formular */
+    h1{font-weight:500;font-size:clamp(2.2rem,3.6vw,3.7rem);line-height:1.12}
+    .lang-switch button{font-size:.66rem;min-height:30px;padding:0 .55rem}
+    .services{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .section-intro{color:var(--muted);font-size:1.1rem;margin:-.6rem 0 0}
+    .fm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}
+    .fm-card{display:flex;flex-direction:column;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;overflow:hidden;color:var(--white);transition:transform .2s,border-color .2s}
+    .fm-card:hover,.fm-card:focus-visible{transform:translateY(-3px);border-color:rgba(237,191,113,.65)}
+    .fm-card-img{aspect-ratio:16/9;background:#0b3a63 center/cover no-repeat}
+    .fm-card-body{display:flex;flex-direction:column;flex:1;padding:1.3rem 1.4rem 1.5rem}
+    .fm-card-no{color:var(--gold);font-size:.72rem;font-weight:700;letter-spacing:.16em;margin-bottom:.6rem;text-transform:uppercase}
+    .fm-card h3{font-size:1.16rem;margin-bottom:.45rem}
+    .fm-card p{color:var(--muted);font-size:.93rem;line-height:1.5;margin-bottom:1.1rem}
+    .fm-more{margin-top:auto;color:var(--gold);font-weight:700;font-size:.88rem}
+    .fm-detail{position:fixed;inset:82px 0 0;z-index:15;overflow-y:auto;background:var(--deep);-webkit-overflow-scrolling:touch}
+    .fm-detail[hidden]{display:none}
+    html.fm-lock,html.fm-lock body{overflow:hidden}
+    .fm-hero{position:relative;isolation:isolate;min-height:360px;display:flex;align-items:flex-end;background:#0b3a63 center/cover no-repeat}
+    .fm-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,29,54,.25) 0%,rgba(0,29,54,.93) 100%)}
+    .fm-hero .container{padding:4rem 0 2.4rem}
+    .fm-crumb{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:1.1rem}
+    .fm-crumb a:hover{color:var(--gold)}
+    .fm-title{font-size:clamp(1.9rem,3.6vw,3rem);margin-bottom:.6rem;max-width:22ch}
+    .fm-lead{color:#e3edf5;font-size:1.12rem;max-width:640px;margin:0}
+    .fm-sections{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;padding:3.4rem 0 1rem}
+    .fm-block h3{font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+    .fm-block p{color:#e3edf5;font-size:1.04rem}
+    .fm-wide{padding:2rem 0 .6rem}
+    .fm-chips{display:flex;flex-wrap:wrap;gap:.55rem;margin:0;padding:0;list-style:none}
+    .fm-chips li{border:1px solid var(--line);border-radius:999px;padding:.5rem .9rem;font-size:.88rem;color:#e5edf5}
+    .fm-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+    .fm-list li{padding:.75rem 1rem;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;background:rgba(255,255,255,.04);font-size:.95rem}
+    .fm-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.9rem}
+    .fm-gallery figure{margin:0}.fm-gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+    .fm-gallery figcaption{font-size:.8rem;color:var(--muted);margin-top:.4rem;line-height:1.4}
+    .fm-closing{font-size:1.2rem;font-weight:600;color:var(--gold);max-width:760px;margin:2rem 0 0}
+    .fm-news-body{padding:3rem 0 1rem;max-width:780px}.fm-news-body p{color:#e3edf5;font-size:1.08rem}
+    .fm-cta{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.5rem;padding:2.5rem 0 1rem}
+    .fm-cta h3{font-size:1.5rem;margin-bottom:.3rem}.fm-cta p{color:var(--muted);margin:0}
+    .fm-back{display:inline-block;margin:1rem 0 4rem;color:var(--muted);font-weight:600}.fm-back:hover{color:var(--gold)}
+    .fm-form-slot{max-width:760px;margin-top:2rem}
+    .fm-form-intro{color:#e3edf5;margin-bottom:1rem}
+    .fm-form-slot .elementor-widget-form{width:100%}
+    .fm-form-slot .elementor-field-group{margin-bottom:.9rem}
+    .fm-form-slot .elementor-field-label{color:var(--white)!important;font-size:.85rem;font-weight:600;margin-bottom:.35rem}
+    .fm-form-slot .elementor-field-textual{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.38)!important;color:var(--white)!important;border-radius:10px!important;padding:.8rem 1rem!important;font:inherit!important;min-height:48px}
+    .fm-form-slot .elementor-field-textual::placeholder{color:rgba(247,249,252,.55)}
+    .fm-form-slot .elementor-button{background:var(--gold)!important;color:var(--deep)!important;border-radius:999px!important;font-weight:700!important;padding:.9rem 1.9rem!important;min-height:52px}
+    .fm-form-slot .elementor-message{color:var(--white)}
+    @media(max-width:1000px){.services{grid-template-columns:1fr}}
+    @media(max-width:900px){.fm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:760px){.fm-detail{top:76px}.fm-sections{grid-template-columns:1fr;gap:2rem;padding:2.4rem 0 .5rem}.fm-hero{min-height:280px}.fm-list{grid-template-columns:1fr}}
+    @media(max-width:560px){.fm-grid{grid-template-columns:1fr}}
+
+    /* Fastmind Update 2: Menuehoehe, Admin-Leiste, Projekt-Untermenue */
+    html{scroll-padding-top:calc(var(--fm-head,124px) + 16px)}
+    .section{scroll-margin-top:0}
+    body.admin-bar .site-header{top:32px}
+    @media(max-width:782px){body.admin-bar .site-header{top:46px}}
+    @media(max-width:600px){body.admin-bar .site-header{top:0}}
+    .fm-detail{top:var(--fm-head,124px)}
+    @media(max-width:760px){.fm-detail{top:var(--fm-head,124px)}}
+    .service-dropdown{z-index:30}
+    @media(max-width:1180px){.nav-area{top:100%;max-height:calc(100vh - var(--fm-head,124px));overflow-y:auto}}
+
+    /* Fastmind Update 3b: Menue als Kasten (Theme-Breite 1140px) – deckend, ohne Blur */
+    .site-header{background:#001d36!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+
+    /* Fastmind Update 4: Detailansicht deckt die ganze Flaeche ab, auch neben dem Menue-Kasten */
+    .fm-detail,body .fm-detail{top:var(--fm-top,0px)!important}
+    .fm-hero .container{padding-top:calc(var(--fm-head,124px) - var(--fm-top,0px) + 3rem)}
+    .fm-hero{min-height:calc(var(--fm-head,124px) - var(--fm-top,0px) + 330px)}
+
+    /* Fastmind Update 5: lokale Schrift, Rechtliches, Footer-Links */
+    .fm-hero-plain{min-height:0!important;background:linear-gradient(145deg,#052d50,#003865)}
+    .fm-hero-plain::after{display:none}
+    .fm-hero-plain .container{padding-bottom:2.6rem}
+    .fm-legal{max-width:820px;padding:3rem 0 1rem}
+    .fm-legal h3{font-size:1.12rem;margin:2rem 0 .6rem;color:var(--white)}
+    .fm-legal h3:first-child{margin-top:0}
+    .fm-legal p{color:#dce8f3;font-size:1rem}
+    .fm-legal a{color:var(--gold);text-decoration:underline}
+    .fm-legal-date{color:var(--muted)!important;margin-top:2rem}
+    .fm-todo{background:#edbf71;color:#001d36;padding:.05rem .35rem;border-radius:4px;font-weight:600}
+    .footer-links{display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center}
+    .footer-links a{color:var(--muted)}
+    .fm-form-privacy{color:var(--muted);font-size:.85rem;max-width:760px;margin-top:.4rem}
+    .fm-form-privacy a{color:var(--gold);text-decoration:underline}
+    .fm-form-slot,.fm-form-slot *{font-family:Inter,Arial,sans-serif}
+  </style>
+<style>
+.fm-form-slot .elementor-field-group label{display:block;margin-bottom:.3rem;font-weight:600}
+.fm-form-slot .elementor-field-textual{display:block;width:100%;padding:.7rem .85rem;border:1px solid rgba(255,255,255,.25);border-radius:6px;color:#fff;font:inherit}
+@media(min-width:1181px){.nav-service{display:flex;align-items:center}}
+.nav-links a{font-size:.8125rem}
+.service-dropdown a{font-size:.875rem;line-height:1.35}
+@media(min-width:1181px){.service-dropdown{min-width:310px}}
+.fm-form-slot .elementor-button{border:0;border-radius:6px;padding:.8rem 1.6rem;font-weight:700;cursor:pointer;color:#0b1f33}
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Fastmind GmbH"><img decoding="async" src="assets/bilder/Fastmind-Logo-v2.png" alt="Fastmind GmbH"></a>
+      <button class="menu-toggle" type="button" aria-controls="nav-area" aria-expanded="false" data-i18n="menu">Menü</button>
+      <div class="nav-area" id="nav-area">
+        <nav class="nav-links" aria-label="Hauptnavigation">
+          <a href="#about" data-i18n="nav_about">ÜBER UNS</a><div class="nav-service"><a href="#services" data-i18n="nav_services">LEISTUNGEN</a><div class="service-dropdown"><a href="#business-consulting" data-i18n="sv1_title">Internationale Unternehmensberatung</a><a href="#international-trade" data-i18n="service_3_title">Internationaler Handel</a><a href="#education" data-i18n="service_4_title">Bildung in Deutschland</a></div></div><div class="nav-service"><a href="#projects" data-i18n="nav_projects">PROJEKTE</a><div class="service-dropdown" id="fm-proj-menu"><a href="#projekt-construction" data-fm-proj="construction">Bauprojekte</a><a href="#projekt-robotics" data-fm-proj="robotics">Robotikprojekte</a><a href="#projekt-healthcare" data-fm-proj="healthcare">Gesundheitswirtschaft &amp; Life Sciences</a><a href="#projekt-trade" data-fm-proj="trade">Internationaler Handel</a><a href="#projekt-education" data-fm-proj="education">Bildungsprojekte</a><a href="#projekt-partnerships" data-fm-proj="partnerships">Internationale Partnerschaften</a></div></div><a href="#news" data-i18n="nav_news">NACHRICHTEN</a><a href="#contact" data-i18n="nav_contact">KONTAKT</a>
+        </nav>
+        <div class="nav-tools"><div class="lang-switch" role="group" aria-label="Sprache wählen"><button type="button" data-lang="de" aria-pressed="true">DE</button><button type="button" data-lang="en" aria-pressed="false">EN</button><button type="button" data-lang="zh" aria-pressed="false">中文</button></div><a class="btn btn-primary header-cta" href="#contact" data-i18n="contact_button">Kontakt aufnehmen</a></div>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title"><div class="container">
+      <span class="eyebrow" data-i18n="hero_kicker">Fastmind GmbH · Düsseldorf</span>
+      <div class="hero-copy">
+      <h1 id="hero-title" data-i18n="hero_title">Aus Chancen werden<br><span>langfristige Partnerschaften.</span></h1>
+      <p class="hero-statement" data-i18n="hero_statement">Wir verbinden Märkte, Unternehmen und Menschen.</p>
+      <p class="hero-description" data-i18n="hero_description">Fastmind GmbH begleitet Unternehmen und Partner bei internationalen Projekten – mit lokaler Expertise, verlässlichen Netzwerken und einem klaren Blick für die praktische Umsetzung.</p>
+      <div class="actions"><a href="#services" class="btn btn-primary" data-i18n="hero_services">Unsere Leistungen →</a><a href="#contact" class="btn btn-outline" data-i18n="contact_action">Kontakt aufnehmen →</a></div>
+    </div></div></section>
+    <div class="brand-strip"><div class="container brand-strip-inner"><strong data-i18n="borderless">Ohne Grenzen: lokal handeln, global denken.</strong><span data-i18n="markets_line">Fastmind GmbH verbindet Märkte, Produkte und Partner mit Klarheit, Vertrauen und praktischer Umsetzung.</span></div></div>
+    <section class="section section-blue" id="about"><div class="container split"><div><span class="eyebrow" data-i18n="nav_about">ÜBER UNS</span><h2 data-i18n="about_title">International denken.<br>Lokal handeln.</h2></div><div class="section-copy"><p data-i18n="about_p1">Fastmind GmbH ist ein international tätiges Beratungs- und Handelsunternehmen mit Sitz in Düsseldorf.</p><p data-i18n="about_p2">Seit 2013 begleiten wir Unternehmen, Institutionen und Partner bei grenzüberschreitenden Projekten und internationalen Geschäftsaktivitäten.</p><p data-i18n="about_p3">Wir verbinden Marktkenntnis, verlässliche Netzwerke und praktische Umsetzung – von der ersten Idee bis zur langfristigen Zusammenarbeit.</p><p class="values" data-i18n="values">Klarheit. Vertrauen. Umsetzung.</p></div></div></section>
+    <section class="section section-deep" id="services"><div class="container"><div class="section-heading"><span class="eyebrow" data-i18n="services_kicker">WAS WIR TUN</span><h2 data-i18n="services_title">Unsere Leistungen</h2></div><div class="services">
+      <article class="service" id="business-consulting"><span class="service-number">01</span><h3 data-i18n="sv1_title">Internationale Unternehmensberatung</h3><p class="tagline" data-i18n="sv1_tag">Von der Strategie zur Umsetzung.</p><p data-i18n="sv1_body">Wir begleiten Unternehmen und Institutionen bei internationalen Kontakten, Marktzugang, Geschäftsentwicklung, Partnersuche und der Umsetzung grenzüberschreitender Projekte.</p></article>
+      <article class="service" id="international-trade"><span class="service-number">02</span><h3 data-i18n="service_3_title">Internationaler Handel</h3><p class="tagline" data-i18n="s3_tag">Produkte. Märkte. Partnerschaften.</p><p data-i18n="s3_body">Fastmind GmbH verbindet ausgewählte Produkte und Hersteller mit internationalen Märkten und unterstützt Beschaffung, Vertrieb, Verhandlung und Projektabwicklung.</p></article>
+      <article class="service" id="education"><span class="service-number">03</span><h3 data-i18n="service_4_title">Bildung in Deutschland</h3><p class="tagline" data-i18n="s4_tag">Studieren. Ankommen. Weiterkommen.</p><p data-i18n="s4_body">Wir begleiten internationale Studierende auf ihrem Weg nach Deutschland – von Bewerbung und Vorbereitung bis zu Visa, Ankunft und Orientierung vor Ort.</p></article>
+    </div></div></section>
+    <section class="section section-mid" id="why"><div class="container"><div class="section-heading"><span class="eyebrow" data-i18n="why_kicker">WARUM FASTMIND GMBH</span><h2 data-i18n="why_title">Warum Fastmind GmbH?</h2></div><div class="why-grid">
+      <article class="why-item"><h3 data-i18n="why_1_title">Lokale Expertise</h3><p data-i18n="why_1">Fundierte Marktkenntnis und langjährige Erfahrung in Deutschland.</p></article>
+      <article class="why-item"><h3 data-i18n="why_2_title">Internationales Netzwerk</h3><p data-i18n="why_2">Verlässliche Partner und gewachsene internationale Geschäftsbeziehungen.</p></article>
+      <article class="why-item"><h3 data-i18n="why_3_title">Praxisnaher Ansatz</h3><p data-i18n="why_3">Wir denken nicht nur strategisch – wir begleiten Projekte bis zur Umsetzung.</p></article>
+      <article class="why-item"><h3 data-i18n="why_4_title">Langfristige Partnerschaften</h3><p data-i18n="why_4">Unser Ziel sind keine kurzfristigen Transaktionen, sondern nachhaltige Zusammenarbeit.</p></article>
+    </div></div></section>
+    <section class="section section-deep topic-section" id="projects"><div class="container"><div class="section-heading"><span class="eyebrow" data-i18n="projects_kicker">05 · PROJEKTE</span><h2 data-i18n="projects_title">Ausgewählte Projekte &amp; Partnerschaften</h2><p class="section-intro" data-i18n="projects_intro">Märkte, Branchen und Menschen verbinden.</p></div><div class="fm-grid" id="fm-project-grid"></div></div></section>
+    <section class="section section-blue" id="news"><div class="container"><div class="section-heading"><span class="eyebrow" data-i18n="nav_news">AKTUELLES</span><h2 data-i18n="news_title">Aktuelles &amp; Veranstaltungen</h2><p class="section-intro" data-i18n="news_intro">Einblicke in unsere internationalen Aktivitäten und Branchenengagements.</p></div><div class="fm-grid" id="fm-news-grid"></div></div></section>
+    <section class="section cta" id="contact"><div class="container"><span class="eyebrow" data-i18n="nav_contact">KONTAKT</span><h2 data-i18n="contact_title">Bereit für den nächsten Schritt?</h2><p class="lead" data-i18n="contact_body">Sie planen ein internationales Projekt oder suchen einen verlässlichen Partner in Deutschland?<br>Sprechen wir über den nächsten Schritt.</p><div class="fm-form-slot" id="fm-form-slot"><p class="fm-form-intro" id="fm-form-intro">Hinterlassen Sie uns eine Nachricht – wir melden uns zeitnah bei Ihnen.</p><div class="elementor-widget-form"><form class="elementor-form" id="fm-mail-form" novalidate><div class="elementor-field-group elementor-field-group-name"><label for="fm-f-name">Name</label><input class="elementor-field-textual" id="fm-f-name" name="name" type="text" required></div><div class="elementor-field-group elementor-field-group-email"><label for="fm-f-email">E-Mail</label><input class="elementor-field-textual" id="fm-f-email" name="email" type="email" required></div><div class="elementor-field-group elementor-field-group-phone"><label for="fm-f-phone">Telefon</label><input class="elementor-field-textual" id="fm-f-phone" name="phone" type="tel"></div><div class="elementor-field-group elementor-field-group-message"><label for="fm-f-message">Ihre Nachricht</label><textarea class="elementor-field-textual" id="fm-f-message" name="message" rows="5" required></textarea></div><button class="elementor-button" type="submit"><span class="elementor-button-text">Nachricht senden</span></button></form></div></div><p class="fm-form-privacy" id="fm-form-privacy">Mit dem Absenden werden Ihre Angaben zur Bearbeitung Ihrer Anfrage verarbeitet. Weitere Informationen finden Sie in unserer <a href="#datenschutz">Datenschutzerklärung</a>.</p><a class="contact-address" href="mailto:info@fast-mind.com">info@fast-mind.com</a></div></section>
+    <div class="fm-detail" id="fm-detail" role="region" aria-live="polite" hidden><div id="fm-detail-body"></div></div>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><span>© <span id="year">2026</span> Fastmind GmbH</span><nav class="footer-links" aria-label="Rechtliches"><a href="#impressum" data-i18n="legal_imprint">Impressum</a><a href="#datenschutz" data-i18n="legal_privacy">Datenschutz</a><a href="mailto:info@fast-mind.com">info@fast-mind.com</a></nav></div></footer>
+  <script>
+    const copy={
+      de:{nav_partnerships:'Partnerships',borderless:'Ohne Grenzen: lokal handeln, global denken.',markets_line:'Fastmind GmbH verbindet Märkte, Produkte und Partner mit Klarheit, Vertrauen und praktischer Umsetzung.',topics_kicker:'PRODUKTE & THEMEN',topics_title:'Unsere Themenfelder',topics_intro:'Die bisherigen Produkt- und Projektfelder im Überblick. Wählen Sie ein Thema für weitere Informationen.',topic_label:'THEMENFELD',close:'Schließen',menu:'Menü',nav_about:'ÜBER UNS',nav_services:'LEISTUNGEN',nav_projects:'PROJEKTE',nav_contact:'KONTAKT',hero_kicker:'Fastmind GmbH · Düsseldorf',hero_statement:'Wir verbinden Märkte, Unternehmen und Menschen.',hero_description:'Fastmind GmbH begleitet Unternehmen und Partner bei internationalen Projekten – mit lokaler Expertise, verlässlichen Netzwerken und einem klaren Blick für die praktische Umsetzung.',hero_services:'Unsere Leistungen →',contact_action:'Kontakt aufnehmen →',about_title:'International denken.<br>Lokal handeln.',about_p1:'Fastmind GmbH ist ein international tätiges Beratungs- und Handelsunternehmen mit Sitz in Düsseldorf.',about_p2:'Seit 2013 begleiten wir Unternehmen, Institutionen und Partner bei grenzüberschreitenden Projekten und internationalen Geschäftsaktivitäten.',about_p3:'Wir verbinden Marktkenntnis, verlässliche Netzwerke und praktische Umsetzung – von der ersten Idee bis zur langfristigen Zusammenarbeit.',values:'Klarheit. Vertrauen. Umsetzung.',services_kicker:'WAS WIR TUN',services_title:'Unsere Leistungen',s1_tag:'Zugang. Austausch. Zusammenarbeit.',s1_body:'Wir unterstützen Unternehmen und Institutionen bei internationalen Kontakten, Delegationen, Standortthemen und der Entwicklung nachhaltiger Geschäftsbeziehungen.',s2_tag:'Von der Strategie zur Umsetzung.',s2_body:'Wir begleiten Unternehmen beim internationalen Marktzugang, bei der Geschäftsentwicklung, Partnersuche und Umsetzung grenzüberschreitender Projekte.',s3_tag:'Produkte. Märkte. Partnerschaften.',s3_body:'Fastmind GmbH verbindet ausgewählte Produkte und Hersteller mit internationalen Märkten und unterstützt Beschaffung, Vertrieb, Verhandlung und Projektabwicklung.',s4_tag:'Studieren. Ankommen. Weiterkommen.',s4_body:'Wir begleiten internationale Studierende auf ihrem Weg nach Deutschland – von Bewerbung und Vorbereitung bis zu Visa, Ankunft und Orientierung vor Ort.',why_title:'Warum Fastmind GmbH?',why_1:'Fundierte Marktkenntnis und langjährige Erfahrung in Deutschland.',why_2:'Verlässliche Partner und gewachsene internationale Geschäftsbeziehungen.',why_3:'Wir denken nicht nur strategisch – wir begleiten Projekte bis zur Umsetzung.',why_4:'Unser Ziel sind keine kurzfristigen Transaktionen, sondern nachhaltige Zusammenarbeit.',projects_title:'Ausgewählte Projekte & Partnerschaften',projects_body:'Unsere Projektfelder reichen von internationalem Handel und Marktzugang bis zu Bildung und grenzüberschreitender Zusammenarbeit.',project_fields:'PROJEKTFELDER',contact_title:'Bereit für den nächsten Schritt?',contact_body:'Sie planen ein internationales Projekt oder suchen einen verlässlichen Partner in Deutschland?<br>Sprechen wir über den nächsten Schritt.'},
+      en:{nav_partnerships:'Partnerships',borderless:'Without borders: act locally, think globally.',markets_line:'Fastmind GmbH connects markets, products and partners with clarity, trust and practical delivery.',topics_kicker:'PRODUCTS & TOPICS',topics_title:'Our areas of work',topics_intro:'Explore the existing product and project areas. Select a topic for more information.',topic_label:'TOPIC',close:'Close',menu:'Menu',nav_about:'ABOUT US',nav_services:'SERVICES',nav_projects:'PROJECTS',nav_contact:'CONTACT',hero_kicker:'Fastmind GmbH · Düsseldorf',hero_statement:'We connect markets, businesses and people.',hero_description:'Fastmind GmbH supports companies and partners in international projects – with local expertise, reliable networks and a clear focus on practical implementation.',hero_services:'Explore our services →',contact_action:'Get in touch →',about_title:'Think internationally.<br>Act locally.',about_p1:'Fastmind GmbH is an international consulting and trading company based in Düsseldorf.',about_p2:'Since 2013, we have supported companies, institutions and partners with cross-border projects and international business activities.',about_p3:'We combine market knowledge, reliable networks and practical implementation – from the first idea to long-term collaboration.',values:'Clarity. Trust. Delivery.',services_kicker:'WHAT WE DO',services_title:'Our services',s1_tag:'Access. Exchange. Collaboration.',s1_body:'We support companies and institutions with international contacts, delegations, location matters and the development of lasting business relationships.',s2_tag:'From strategy to implementation.',s2_body:'We support companies with international market access, business development, partner searches and the implementation of cross-border projects.',s3_tag:'Products. Markets. Partnerships.',s3_body:'Fastmind GmbH connects selected products and manufacturers with international markets and supports sourcing, sales, negotiation and project delivery.',s4_tag:'Study. Arrive. Move forward.',s4_body:'We guide international students on their way to Germany – from applications and preparation to visas, arrival and orientation on site.',why_title:'Why Fastmind GmbH?',why_1:'In-depth market knowledge and many years of experience in Germany.',why_2:'Reliable partners and established international business relationships.',why_3:'We go beyond strategy and support projects through implementation.',why_4:'Our goal is lasting collaboration rather than short-term transactions.',projects_title:'Selected Projects & Partnerships',projects_body:'Our project areas span international trade and market access, industrial projects, education, business delegations and cross-border cooperation.',project_fields:'PROJECT AREAS',contact_title:'Ready for the next step?',contact_body:'Planning an international project or looking for a reliable partner in Germany?<br>Let’s talk about the next step.'},
+      zh:{nav_partnerships:'伙伴关系',borderless:'跨越边界：立足本地，放眼全球。',markets_line:'Fastmind GmbH 以清晰、信任和务实执行连接市场、产品与合作伙伴。',topics_kicker:'产品与主题',topics_title:'我们的业务领域',topics_intro:'了解现有的产品与项目领域，选择主题以获取更多信息。',topic_label:'主题',close:'关闭',menu:'菜单',nav_about:'关于我们',nav_services:'服务',nav_projects:'项目',nav_contact:'联系',hero_kicker:'Fastmind GmbH · 杜塞尔多夫',hero_statement:'我们连接市场、企业与人。',hero_description:'Fastmind GmbH 凭借本地专业知识、可靠的网络以及对实际落地的清晰关注，陪伴企业与合作伙伴推进国际项目。',hero_services:'了解我们的服务 →',contact_action:'联系我们 →',about_title:'放眼国际。<br>立足本地。',about_p1:'Fastmind GmbH 是一家总部位于杜塞尔多夫、从事国际咨询与贸易的公司。',about_p2:'自 2013 年以来，我们一直陪伴企业、机构和合作伙伴开展跨境项目与国际业务。',about_p3:'我们将市场知识、可靠网络和实际执行相结合，从最初的构想到长期合作。',values:'清晰。信任。落实。',services_kicker:'我们的业务',services_title:'我们的服务',s1_tag:'连接。交流。合作。',s1_body:'我们协助企业和机构建立国际联系，组织代表团，处理选址议题，并发展可持续的商业关系。',s2_tag:'从战略到落实。',s2_body:'我们支持企业获得国际市场准入、发展业务、寻找合作伙伴，并落实跨境项目。',s3_tag:'产品。市场。伙伴关系。',s3_body:'Fastmind GmbH 将精选产品和制造商与国际市场连接起来，并支持采购、销售、谈判和项目执行。',s4_tag:'求学。抵达。发展。',s4_body:'我们陪伴国际学生赴德国学习，从申请与准备，到签证、抵达及当地生活指导。',why_title:'为什么选择 Fastmind GmbH？',why_1:'深厚的市场知识以及在德国积累的多年经验。',why_2:'可靠的合作伙伴以及长期建立的国际商业关系。',why_3:'我们不仅制定战略，也陪伴项目落实。',why_4:'我们的目标是可持续的长期合作，而非短期交易。',projects_title:'精选项目与伙伴关系',projects_body:'我们的项目领域涵盖国际贸易、市场准入、工业项目、教育、商务代表团和跨境合作。',project_fields:'项目领域',contact_title:'准备迈出下一步？',contact_body:'您正在筹划国际项目，或寻找德国值得信赖的合作伙伴？<br>让我们谈谈下一步。'}
+    };
+    Object.assign(copy.de,{contact_button:'Kontakt aufnehmen',
+      nav_news:'NACHRICHTEN',news_title:'Nachrichten',
+      hero_title:'Aus Chancen werden<br><span>langfristige Partnerschaften.</span>',
+      service_1_title:'Unternehmensservices',service_2_title:'Internationale Unternehmensberatung',service_3_title:'Internationaler Handel',service_4_title:'Bildung in Deutschland',
+      why_kicker:'WARUM FASTMIND GMBH',why_1_title:'Lokale Expertise',why_2_title:'Internationales Netzwerk',why_3_title:'Praxisnaher Ansatz',why_4_title:'Langfristige Partnerschaften',
+      projects_kicker:'05 · PROJEKTE',project_label:'PROJEKTBEREICH',
+      project_1_title:'Internationaler Handel',project_1_summary:'Produkte und Hersteller mit Märkten<br>verbinden.',
+      project_2_title:'Marktzugang',project_2_summary:'Neue Märkte mit lokaler Kenntnis<br>erschließen.',
+      project_3_title:'Industrieprojekte',project_3_summary:'Grenzüberschreitende Vorhaben praktisch begleiten.',
+      project_4_title:'Bildung',project_4_summary:'Internationale Wege nach Deutschland<br>unterstützen.',
+      project_5_title:'Wirtschaftsdelegationen',project_5_summary:'Kontakte und Austausch zwischen<br>Partnern fördern.',
+      project_6_title:'Grenzüberschreitende<br>Zusammenarbeit',project_6_summary:'Verlässliche langfristige Partnerschaften aufbauen.'
+    });
+    Object.assign(copy.en,{contact_button:'Contact us',
+      nav_news:'NEWS',news_title:'News',
+      hero_title:'Turning Opportunities<br><span>into Lasting Partnerships</span>',
+      service_1_title:'Business Services',service_2_title:'International Business Consulting',service_3_title:'International Trade',service_4_title:'Education in Germany',
+      why_kicker:'WHY FASTMIND GMBH',why_1_title:'Local Expertise',why_2_title:'International Network',why_3_title:'Practical Approach',why_4_title:'Long-term Partnerships',
+      projects_kicker:'05 · PROJECTS',project_label:'PROJECT AREA',
+      project_1_title:'International Trade',project_1_summary:'Connecting products and manufacturers with markets.',
+      project_2_title:'Market Access',project_2_summary:'Entering new markets with local knowledge.',
+      project_3_title:'Industrial Projects',project_3_summary:'Supporting cross-border projects through delivery.',
+      project_4_title:'Education',project_4_summary:'Supporting international pathways to Germany.',
+      project_5_title:'Business Delegations',project_5_summary:'Building contacts and exchange between partners.',
+      project_6_title:'Cross-border Cooperation',project_6_summary:'Building reliable long-term partnerships.'
+    });
+    Object.assign(copy.zh,{contact_button:'联系我们',
+      nav_news:'新闻',news_title:'新闻',
+      hero_title:'把握机遇，<br><span>建立长久伙伴关系。</span>',
+      service_1_title:'商务服务',service_2_title:'国际商务咨询',service_3_title:'国际贸易',service_4_title:'德国教育服务',
+      why_kicker:'为什么选择 Fastmind GmbH',why_1_title:'本地专长',why_2_title:'国际网络',why_3_title:'务实方法',why_4_title:'长期伙伴关系',
+      projects_kicker:'05 · 项目',project_label:'项目领域',
+      project_1_title:'国际贸易',project_1_summary:'连接产品、制造商与市场。',
+      project_2_title:'市场准入',project_2_summary:'凭借本地知识开拓新市场。',
+      project_3_title:'工业项目',project_3_summary:'支持跨境项目的实际落地。',
+      project_4_title:'教育',project_4_summary:'支持通往德国的国际教育之路。',
+      project_5_title:'商务代表团',project_5_summary:'促进合作伙伴间的联系与交流。',
+      project_6_title:'跨境合作',project_6_summary:'建立可靠、长期的伙伴关系。'
+    });
+
+const FM_UP='assets/bilder/';
+const FM_IMG={construction:FM_UP+'fastmind-projekt-construction.jpg',robotics:FM_UP+'fastmind-projekt-robotics.jpg',healthcare:FM_UP+'fastmind-projekt-healthcare.jpg',trade:FM_UP+'fastmind-projekt-trade.jpg',education:FM_UP+'fastmind-projekt-education.jpg',partnerships:FM_UP+'fastmind-projekt-partnerships.jpg',medica:FM_UP+'fastmind-news-medica-2026.jpg',tube:FM_UP+'fastmind-news-tube-china-2026.jpg',diecast:FM_UP+'fastmind-news-china-diecasting-2026.jpg'};
+const FM_EDU_GALLERY=[[1,'a'],[2,'a'],[3,'a'],[4,'a'],[5,'a'],[6,'b'],[7,'b']].map(function(x){return {src:FM_UP+'fastmind-bildung-'+x[0]+'.jpg',cap:x[1]};});
+const FM_PROJECTS=[
+{id:'construction',no:'01',
+de:{t:'Bauprojekte',tag:'Materialien, Technologie und Projektlösungen.',lead:'Internationale Zusammenarbeit in Bau und Infrastruktur.',
+ov:['Fastmind GmbH unterstützt internationale Bau- und Infrastrukturprojekte, indem wir Projektentwickler, Bauunternehmen, Hersteller und spezialisierte Lieferanten zusammenbringen.','Unser Fokus liegt auf innovativen Baustoffen, Technologien zur Betonbewehrung, Industrieprodukten und projektspezifischen Beschaffungslösungen. Über unser internationales Netzwerk fördern wir die technische und kaufmännische Zusammenarbeit zwischen Herstellern und Projektpartnern.'],
+areas:['Baustoffe und Bautechnologien','Stahlfaserbeton','UHPC und Hochleistungsbeton','Kunststofffasern und Bewehrungsmaterialien','Stahldraht und Metallprodukte','Ausstattung von Gewerbe- und Wohnprojekten','Nachhaltige Baulösungen'],
+serv:['Internationale Beschaffung und Lieferantenqualifizierung','Technische und kaufmännische Koordination','Projektspezifische Beschaffung','Unterstützung bei Lieferung und Projektumsetzung']},
+en:{t:'Construction Projects',tag:'Materials, technology and project solutions.',lead:'International cooperation in construction and infrastructure.',
+ov:['Fastmind GmbH supports international construction and infrastructure projects by connecting project developers, contractors, manufacturers and specialist suppliers.','We focus on innovative construction materials, concrete reinforcement technologies, industrial products and project-specific procurement solutions. Through our international network, we facilitate technical and commercial cooperation between manufacturers and project partners.'],
+areas:['Construction materials and technologies','Steel fibre reinforced concrete','UHPC and high-performance concrete','Synthetic fibres and reinforcement materials','Steel wire and metal products','Commercial and residential project furnishing','Sustainable construction solutions'],
+serv:['International sourcing and supplier qualification','Technical and commercial coordination','Project-specific procurement','Delivery and project implementation support']},
+zh:{t:'建筑工程项目',tag:'材料、技术与项目解决方案。',lead:'建筑与基础设施领域的国际合作。',
+ov:['Fastmind GmbH 为国际建筑及基础设施工程项目提供商务支持，连接项目开发商、建筑承包商、生产企业及专业供应商。','我们重点关注创新建筑材料、混凝土增强技术、工业产品及工程项目专项采购，通过国际商务网络促进制造商与工程项目合作伙伴之间的技术及商业合作。'],
+areas:['建筑材料及建筑技术','钢纤维增强混凝土','超高性能混凝土','合成纤维及增强材料','钢丝及金属制品','商业及住宅项目家具配套','可持续建筑解决方案'],
+serv:['国际采购及供应商筛选','技术及商务协调','工程项目专项采购','交付及项目实施支持']}},
+{id:'robotics',no:'02',
+de:{t:'Robotikprojekte',tag:'Innovation mit industriellen Anwendungen verbinden.',lead:'Internationale Zusammenarbeit in Robotik und Automatisierung.',
+ov:['Fastmind GmbH fördert die internationale Geschäftsentwicklung und Zusammenarbeit in den Bereichen Robotik, Automatisierung und intelligente Fertigung.','Wir verbinden innovative Robotikhersteller und Technologieanbieter mit industriellen Anwendern, Systemintegratoren und internationalen Vertriebspartnern. Im Mittelpunkt stehen Marktentwicklung, anwendungsorientierte Kooperationen und der Aufbau nachhaltiger Geschäftsbeziehungen.'],
+areas:['Industrierobotik','Kollaborative Roboter (Cobots)','Servicerobotik','Intelligente Fertigung','Industrielle Automatisierung','Intelligente Logistiksysteme','Robotik-Anwendungslösungen'],
+serv:['Europäische Marktentwicklung','Identifizierung industrieller Kunden','Partnerschaften mit Vertriebspartnern und Systemintegratoren','Technologie- und Anwendungskooperationen','Lokale Geschäftsvertretung in Europa']},
+en:{t:'Robotics Projects',tag:'Connecting innovation with industrial applications.',lead:'International cooperation in robotics and automation.',
+ov:['Fastmind GmbH facilitates international business development and cooperation in robotics, automation and intelligent manufacturing.','We connect innovative robotics manufacturers and technology providers with industrial users, system integrators and international distribution partners. Our focus is on market development, application-oriented cooperation and the establishment of sustainable commercial partnerships.'],
+areas:['Industrial robotics','Collaborative robots (Cobots)','Service robotics','Intelligent manufacturing','Industrial automation','Intelligent logistics systems','Robotics application solutions'],
+serv:['European market development','Industrial customer identification','Distribution and system integration partnerships','Technology and application cooperation','Local business representation']},
+zh:{t:'机器人与自动化项目',tag:'连接创新与工业应用。',lead:'机器人与自动化领域的国际合作。',
+ov:['Fastmind GmbH 致力于机器人、自动化及智能制造领域的国际市场开发与商业合作。','我们连接具有创新能力的机器人制造商、技术供应商、工业应用企业、系统集成商及国际销售合作伙伴，重点推动市场拓展、实际应用场景合作以及长期商业合作关系的建立。'],
+areas:['工业机器人','协作机器人','服务机器人','智能制造','工业自动化','智能物流系统','机器人应用解决方案'],
+serv:['欧洲市场拓展','工业客户开发','经销商及系统集成合作伙伴开发','技术及应用合作','欧洲本地商务代表服务']}},
+{id:'healthcare',no:'03',
+de:{t:'Gesundheitswirtschaft & Life Sciences',tag:'Innovationen im Gesundheitswesen mit globalen Märkten verbinden.',lead:'Internationale Zusammenarbeit in Pharma, Medizintechnik und Gesundheit.',
+ov:['Fastmind GmbH unterstützt die internationale Geschäftsentwicklung und strategische Zusammenarbeit in der Gesundheitswirtschaft und den Life Sciences.','Wir verbinden Pharmaunternehmen, Medizintechnikhersteller, Anbieter von Gesundheitsprodukten und internationale Geschäftspartner – mit besonderem Fokus auf die Zusammenarbeit zwischen Europa und Asien.','Unser Ziel ist die internationale Einführung innovativer Gesundheitsprodukte: durch Marktentwicklung, Vertriebspartnerschaften, Lizenzmöglichkeiten und regulatorische Koordination.'],
+areas:['Arzneimittel und innovative Therapien','Medizinprodukte und Medizintechnik','Dermatologie und Hautpflege','Wundversorgung und Desinfektionsprodukte','Ernährungs- und Gesundheitsprodukte','Tiermedizin und Tiergesundheit','Lizenzierung und Vertrieb von Arzneimitteln'],
+serv:['Identifizierung und Bewertung von Produkten','Internationale Marktanalyse','Identifizierung von Geschäftspartnern','Koordination von Lizenzierung und Vertrieb','Regulatorische Koordination und Unterstützung beim Markteintritt','Internationale Geschäftsverhandlungen']},
+en:{t:'Healthcare & Life Sciences Projects',tag:'Connecting healthcare innovation with global markets.',lead:'International cooperation in pharmaceuticals, medical technology and healthcare.',
+ov:['Fastmind GmbH supports international business development and strategic cooperation in the healthcare and life sciences sectors.','We connect pharmaceutical companies, medical technology manufacturers, healthcare product suppliers and international business partners, with a particular focus on cooperation between Europe and Asia.','Our objective is to facilitate the international introduction of innovative healthcare products through market development, distribution partnerships, licensing opportunities and regulatory coordination.'],
+areas:['Pharmaceuticals and innovative therapies','Medical devices and technologies','Dermatology and skin care','Wound care and disinfection products','Nutritional and healthcare products','Veterinary and animal healthcare','Pharmaceutical licensing and distribution'],
+serv:['Product identification and evaluation','International market assessment','Commercial partner identification','Licensing and distribution coordination','Regulatory coordination and market entry support','International business negotiations']},
+zh:{t:'医疗健康与生命科学项目',tag:'连接医疗健康创新与全球市场。',lead:'医药、医疗技术与健康领域的国际合作。',
+ov:['Fastmind GmbH 致力于医疗健康与生命科学领域的国际市场拓展及战略合作。','我们连接制药企业、医疗技术制造商、健康产品供应商及国际商业合作伙伴，重点推动欧洲与亚洲之间的医疗健康产业合作。','通过国际市场开发、销售渠道建设、产品授权合作及法规事务协调，促进创新医疗健康产品进入国际市场。'],
+areas:['医药产品及创新疗法','医疗器械及医疗技术','皮肤科及皮肤护理','伤口护理及消毒产品','营养及健康产品','动物医疗及健康产品','医药产品授权及分销合作'],
+serv:['产品筛选及评估','国际市场评估','商业合作伙伴开发','产品授权及分销合作协调','法规事务协调及市场准入支持','国际商务谈判']}}
+];
+FM_PROJECTS.push(
+{id:'trade',no:'04',
+de:{t:'Internationaler Handel',tag:'Maschinen, Industrieprodukte und globale Märkte verbinden.',lead:'Verlässliche Lieferbeziehungen zwischen Herstellern und Kunden weltweit.',
+ov:['Fastmind GmbH ist im internationalen Handel tätig und verbindet Hersteller, Lieferanten und Industriekunden auf globalen Märkten.','Unsere Schwerpunkte sind Maschinen, Industrieanlagen, Metallprodukte, technische Werkstoffe sowie ausgewählte hochwertige europäische Produkte.','Wir unterstützen bei internationaler Beschaffung, Lieferantenauswahl, kaufmännischen Verhandlungen, Import- und Exportkoordination sowie beim Aufbau verlässlicher, langfristiger Lieferbeziehungen.'],
+areas:['Maschinen und Industrieanlagen','Werkzeugmaschinen und Präzisionskomponenten','Industrielle Produktionslinien','Stahldraht und Metallprodukte','Industrielle Rohstoffe','Technische Produkte und Ingenieurprodukte','Ausgewählte europäische Konsumgüter'],
+serv:['Internationale Beschaffung','Identifizierung von Herstellern und Lieferanten','Kaufmännische Verhandlungen und Preisverhandlungen','Koordination von Import und Export','Aufbau internationaler Vertriebskanäle','Koordination von Lieferung und Kundendienst']},
+en:{t:'International Trade',tag:'Connecting machinery, industrial products and global markets.',lead:'Reliable supply relationships between manufacturers and customers worldwide.',
+ov:['Fastmind GmbH is engaged in international trade, connecting manufacturers, suppliers and industrial customers across global markets.','Our activities focus on machinery, industrial equipment, metal products, technical materials and selected high-quality European products.','We support international sourcing, supplier selection, commercial negotiations, import and export coordination, and the development of reliable long-term supply relationships.'],
+areas:['Machinery and industrial equipment','Machine tools and precision components','Industrial production lines','Steel wire and metal products','Industrial raw materials','Technical and engineering products','Selected European consumer products'],
+serv:['International procurement','Manufacturer and supplier identification','Commercial and price negotiations','Import and export coordination','International distribution development','Delivery and after-sales coordination']},
+zh:{t:'国际贸易',tag:'连接机械设备、工业产品与全球市场。',lead:'在全球制造商与客户之间建立可靠的供货关系。',
+ov:['Fastmind GmbH 从事国际贸易业务，连接全球市场中的生产企业、供应商及工业客户。','我们的业务重点涵盖机械设备、工业装备、金属制品、工业技术材料以及精选欧洲优质产品。','通过国际采购、供应商筛选、商务谈判、进出口协调及供应链管理，帮助客户建立稳定、可靠的长期供货关系。'],
+areas:['机械设备及工业装备','机床及精密零部件','工业生产线','钢丝及金属制品','工业原材料','工程技术产品','精选欧洲消费品'],
+serv:['国际采购','生产厂家及供应商开发','商务及价格谈判','进出口业务协调','国际销售渠道建设','交付及售后服务协调']}},
+{id:'education',no:'05',
+de:{t:'Bildungsprojekte',tag:'Bildung in Deutschland – Lernen, Leben und Wachsen.',lead:'Wir begleiten internationale Schüler, Studierende und ihre Familien auf dem Weg nach Deutschland.',
+ov:['Fastmind GmbH unterstützt internationale Schüler, Studierende und ihre Familien bei der Planung und Umsetzung ihres Bildungswegs in Deutschland.','Unsere Leistungen gehen über Schul- und Hochschulbewerbungen hinaus: Wir begleiten persönlich – von der ersten Planung und Schulwahl über die Ankunft in Deutschland bis zur kulturellen Integration und laufenden Betreuung vor Ort.','Darüber hinaus fördern wir internationale Bildungskooperationen zwischen Schulen, Hochschulen und Bildungseinrichtungen.'],
+areas:['Weiterführende Schulen in Deutschland (Gymnasien und internationale Schulen)','Internate in Deutschland','Summer School & Winter School','Studienvorbereitung für deutsche Hochschulen','Bildungsplanung und Bewerbung','Internationaler Schüleraustausch','Betreuung vor Ort in Deutschland','Internationale Bildungspartnerschaften','Hochschulen und Hochschulbildung in Deutschland','Sprachkurse'],
+serv:['Individuelle Bildungsplanung','Auswahl von Schule und Hochschule','Begleitung bei Bewerbung und Visum','Organisation von Ankunft und Unterkunft','Betreuung internationaler Studierender vor Ort','Kommunikation zwischen Familien und Schulen','Unterstützung bei kultureller Integration und persönlicher Entwicklung'],
+voc:['Pflegefachfrau / Pflegefachmann','Elektroniker/in für Energie- und Gebäudetechnik','Elektroniker/in für Geräte und Systeme','Karosseriebauer/in','Kunststofftechnologe/-technologin (Blasform / Spritzguss)','Fahrzeuglackierer/in','Holzmechaniker/in','Rohrleitungsbauer/in','Berufskraftfahrer/in','Bäcker/in','… und weitere Berufe'],
+closing:'Fastmind GmbH ist nicht nur eine professionelle Bildungsberatung, sondern auch Ihr sicherer Hafen und Ihr Zuhause in Deutschland.',
+cap:{a:'Mit einer europäischen Delegation für Berufsbildung zu Besuch an einer Berufsfachschule',b:'Unsere deutschen Kolleginnen und Kollegen auf einer Bildungsmesse'}},
+en:{t:'Education Projects',tag:'Education in Germany – Learning, Living and Growing.',lead:'Guiding international students and their families on their way to Germany.',
+ov:['Fastmind GmbH supports international students and their families in planning and pursuing educational opportunities in Germany.','Our services extend beyond school and university applications. We provide individual guidance throughout the educational journey, from initial planning and school selection to arrival in Germany, cultural integration and ongoing local support.','We also facilitate international educational cooperation between schools, universities and educational institutions.'],
+areas:['German secondary school education (Gymnasium and international schools)','German boarding schools','Summer School & Winter School','German university preparatory courses','Educational planning and applications','International student exchange','Local student support in Germany','International educational partnerships','German universities and higher education','Language training'],
+serv:['Individual educational planning','School and university selection','Application and visa guidance','Arrival and accommodation coordination','Local support for international students','Communication between families and schools','Cultural integration and personal development support'],
+voc:['Nursing specialist (Pflegefachfrau / Pflegefachmann)','Electronics technician for energy and building technology','Electronics technician for devices and systems','Vehicle body builder','Plastics technologist (blow moulding / injection moulding)','Vehicle painter','Wood mechanic','Pipeline builder','Professional driver','Baker','… and more positions'],
+closing:'Fastmind GmbH is not only a professional education consulting organisation, but also a harbour and a home for you in Germany.',
+cap:{a:'Leading a European vocational education delegation on a visit to a vocational school',b:'Our German colleagues at an education fair'}},
+zh:{t:'国际教育项目',tag:'学在德国——学习、生活和成长。',lead:'陪伴国际学生及其家庭走向德国。',
+ov:['Fastmind GmbH 为国际学生及其家庭提供赴德教育规划及留学支持服务。','我们的服务不仅限于学校及大学申请，更贯穿学生在德国学习与成长的全过程，从前期教育规划、学校选择，到抵达德国后的生活安排、文化融入及持续的本地陪伴。','同时，我们积极促进德国与国际学校、大学及教育机构之间的交流与合作。'],
+areas:['德国中学教育（德国文理中学和国际学校）','德国寄宿学校','夏令营和冬令营','德国大学预备课程','教育规划和学校申请','国际学生交换项目','德国落地本土化服务','国际教育机构合作','德国大学和高等教育','语言培训'],
+serv:['个性化教育规划','学校及大学选择','申请及签证辅导','抵德及住宿安排','留学生本地生活陪伴','家庭与学校之间的沟通协调','文化融入及个人成长支持'],
+voc:['护士 – Pflegefachfrau / Pflegefachmann','能源与建筑电气技术员 – Elektroniker Energie- und Gebäudetechnik','电子设备与系统技术员 – Elektroniker Geräte und Systeme','汽车车身制造与维修技师 – Karosseriebauer','塑料与橡胶加工技术员 – Kunststofftechnologe Blasform / Spritzguss','汽车喷漆技师 – Fahrzeuglackierer','木制品制造与加工技术员 – Holzmechaniker','管道施工技术工 – Rohrleitungsbauer','卡车司机 – Berufskraftfahrer','面包师 – Bäcker','更多职位……'],
+closing:'Fastmind GmbH 不仅是一家专业的教育咨询服务机构，更是你在德国的避风港湾，是你在德国的家。',
+cap:{a:'带队欧洲职业教育展团访问职业中专',b:'我们的德国同事在教育展'}}},
+{id:'partnerships',no:'06',
+de:{t:'Internationale Partnerschaften',tag:'Aus Chancen werden langfristige Partnerschaften.',lead:'Grenzüberschreitende Zusammenarbeit von der ersten Idee bis zur Umsetzung.',
+ov:['Fastmind GmbH unterstützt Unternehmen, Institutionen und Branchenverbände beim Aufbau und bei der Entwicklung nachhaltiger internationaler Geschäftsbeziehungen.','Mit Sitz in Düsseldorf verbinden wir lokale Expertise mit internationalen Netzwerken und fördern grenzüberschreitende Kooperationen, strategische Partnerschaften, Markteintritte und investitionsbezogene Projekte.','Unser Ansatz geht über erste Geschäftskontakte hinaus: Wir begleiten unsere Partner während der gesamten Zusammenarbeit – von der Identifizierung von Chancen und dem Aufbau von Kontakten bis zu Verhandlungen und Projektumsetzung.'],
+areas:['Internationale Geschäftsentwicklung','Strategische Geschäftspartnerschaften','Markteintritt in Europa','Internationale Investitionskooperation','Regierungs- und Wirtschaftsdelegationen','Industrielle und institutionelle Kooperation','Lokale Geschäftsvertretung'],
+serv:['Identifizierung strategischer Partner','Internationales Business-Matchmaking','Wirtschaftsdelegationen und Unternehmensbesuche','Internationale Messen und Geschäftstreffen','Lokale Geschäftsvertretung in Deutschland','Unterstützung bei Investitionen und Unternehmensansiedlung','Langfristige Projektkoordination']},
+en:{t:'International Partnerships',tag:'Turning opportunities into lasting partnerships.',lead:'Cross-border cooperation from the first idea to implementation.',
+ov:['Fastmind GmbH supports companies, institutions and industry organisations in establishing and developing sustainable international business relationships.','Based in Düsseldorf, Germany, we combine local expertise with international networks to facilitate cross-border cooperation, strategic partnerships, market entry and investment-related projects.','Our approach goes beyond initial business introductions. We support our partners throughout the cooperation process, from identifying opportunities and establishing contacts to commercial negotiations and project implementation.'],
+areas:['International business development','Strategic business partnerships','European market entry','International investment cooperation','Government and business delegations','Industrial and institutional cooperation','Local business representation'],
+serv:['Strategic partner identification','International business matchmaking','Business delegations and company visits','International exhibitions and business meetings','Local business representation in Germany','Investment and business establishment support','Long-term project coordination']},
+zh:{t:'国际商业合作',tag:'把握机遇，建立长久伙伴关系。',lead:'从最初构想到项目落地的跨境合作。',
+ov:['Fastmind GmbH 为企业、机构及行业组织提供国际商务合作支持，帮助建立并发展具有长期价值的国际商业关系。','依托德国杜塞尔多夫的本地资源及国际商务网络，我们推动跨国合作、战略伙伴关系、海外市场进入及投资相关项目。','我们的服务不仅限于初期商务资源介绍，更贯穿整个合作过程，从商业机会识别、合作伙伴建立，到商务谈判及项目实施。'],
+areas:['国际商务拓展','战略商业合作','欧洲市场进入','国际投资合作','政府及企业商务考察','产业及机构合作','海外本地商务代表服务'],
+serv:['战略合作伙伴开发','国际商务资源对接','商务考察及企业拜访','国际展会及商务会议','德国本地商务代表服务','投资及企业落地支持','长期项目协调']}}
+);
+const FM_NEWS=[
+{id:'medica-2026',img:'medica',
+de:{type:'Messe',date:'16.–19. November 2026 · Düsseldorf',t:'Fastmind GmbH auf der MEDICA 2026',sub:'Innovationen im Gesundheitswesen mit internationalen Märkten verbinden',body:['Fastmind GmbH nahm vom 16. bis 19. November 2026 an der MEDICA in Düsseldorf teil.','Im Mittelpunkt standen der internationale Austausch mit Herstellern und Branchenpartnern sowie die Erschließung neuer Kooperationsmöglichkeiten in den Bereichen Pharma, Medizintechnik und Gesundheitsprodukte.','Mit besonderem Fokus auf die Zusammenarbeit zwischen Europa und Asien unterstützen wir die internationale Marktentwicklung, den Aufbau von Vertriebsstrukturen und die Entwicklung langfristiger strategischer Partnerschaften.']},
+en:{type:'Trade Fair',date:'16–19 November 2026 · Düsseldorf',t:'Fastmind GmbH at MEDICA 2026',sub:'Connecting healthcare innovation with global markets',body:['Fastmind GmbH participated in MEDICA 2026 in Düsseldorf from 16 to 19 November 2026.','Our activities focused on international exchanges with manufacturers and industry partners, exploring new opportunities for cooperation in pharmaceuticals, medical technology and healthcare products.','With a particular focus on cooperation between Europe and Asia, we support international market development, distribution partnerships and the establishment of long-term strategic business relationships.']},
+zh:{type:'展会',date:'2026年11月16日至19日｜德国杜塞尔多夫',t:'Fastmind GmbH 参加2026年杜塞尔多夫国际医疗展',sub:'连接医疗健康创新与全球市场',body:['Fastmind GmbH 于2026年11月16日至19日参加了在德国杜塞尔多夫举办的 MEDICA 国际医疗展。','此次活动重点围绕医药产品、医疗技术及健康护理产品，与国际制造商及行业合作伙伴开展商务交流，探索新的国际合作机会。','我们尤其关注欧洲与亚洲之间的医疗健康产业合作，致力于推动国际市场拓展、销售渠道建设及长期战略合作伙伴关系的发展。']}},
+{id:'tube-china-2026',img:'tube',
+de:{type:'Messe',date:'21.–24. September 2026 · Shanghai',t:'Fastmind GmbH auf der Tube China 2026',sub:'Internationale Zusammenarbeit in der Rohr- und Metallindustrie',body:['Fastmind GmbH nahm vom 21. bis 24. September 2026 an der Tube China in Shanghai teil.','Die internationale Fachmesse bot eine Plattform für den Austausch über Rohrprodukte, metallische Werkstoffe, Fertigungstechnologien und industrielle Anlagen.','Im Fokus unserer Aktivitäten standen die internationale Beschaffung, die Identifizierung geeigneter Hersteller und Lieferanten sowie die Entwicklung neuer Kooperationsmöglichkeiten zwischen europäischen und asiatischen Industrieunternehmen.','Fastmind GmbH setzt sich für den Aufbau zuverlässiger internationaler Lieferketten und langfristiger industrieller Partnerschaften ein.']},
+en:{type:'Trade Fair',date:'21–24 September 2026 · Shanghai',t:'Fastmind GmbH at Tube China 2026',sub:'Exploring new opportunities in the tube and metal industries',body:['Fastmind GmbH participated in Tube China 2026, the International Tube & Pipe Industry Trade Fair, held in Shanghai from 21 to 24 September 2026.','The exhibition provided a platform for international exchange in tube and pipe products, metal materials, manufacturing technologies and industrial equipment.','Our activities focused on international sourcing, manufacturer and supplier identification, and exploring new opportunities for cooperation between European and Asian industrial enterprises.','Fastmind GmbH is committed to developing reliable international supply chains and long-term industrial partnerships.']},
+zh:{type:'展会',date:'2026年9月21日至24日｜中国上海',t:'Fastmind GmbH 参加2026年上海国际管材展览会',sub:'探索管材及金属工业领域的国际合作机遇',body:['Fastmind GmbH 于2026年9月21日至24日参加了在上海举办的第十二届中国国际管材展览会（Tube China 2026）。','展会为管材产品、金属材料、生产制造技术及工业设备领域的国际交流提供了专业平台。','此次活动重点关注国际采购、优质生产企业及供应商开发，以及欧洲与亚洲工业企业之间的新合作机会。','Fastmind GmbH 致力于建立稳定可靠的国际供应链，推动工业领域的长期国际合作。']}},
+{id:'china-diecasting-2026',img:'diecast',
+de:{type:'Messe',date:'15.–17. Juli 2026 · Shanghai',t:'Fastmind GmbH auf der CHINA DIECASTING & CHINA NONFERROUS 2026',sub:'Moderne Fertigungstechnologien und internationale Industriekooperationen',body:['Fastmind GmbH nahm vom 15. bis 17. Juli 2026 an der CHINA DIECASTING & CHINA NONFERROUS in Shanghai teil.','Die Fachmesse bot einen umfassenden Einblick in innovative Druckgusstechnologien, Nichteisenmetalle, Leichtbauwerkstoffe, Präzisionsbauteile und moderne Fertigungsanlagen.','Im Mittelpunkt unserer Aktivitäten standen die Identifizierung geeigneter Produktionspartner, die internationale Beschaffung von Industrieprodukten sowie neue Kooperationsmöglichkeiten in der metallverarbeitenden Industrie.','Fastmind GmbH unterstützt die internationale Zusammenarbeit zwischen Herstellern, Technologieanbietern und industriellen Abnehmern.']},
+en:{type:'Trade Fair',date:'15–17 July 2026 · Shanghai',t:'Fastmind GmbH at CHINA DIECASTING & CHINA NONFERROUS 2026',sub:'Connecting advanced manufacturing and international industrial markets',body:['Fastmind GmbH participated in CHINA DIECASTING & CHINA NONFERROUS 2026, held in Shanghai from 15 to 17 July 2026.','The exhibition provided comprehensive insights into innovative die-casting technologies, non-ferrous metals, lightweight materials, precision components and advanced manufacturing equipment.','Our activities focused on identifying suitable manufacturing partners, international sourcing of industrial products, and exploring new business opportunities in the metal processing industry.','Fastmind GmbH supports international cooperation between manufacturers, technology providers and industrial customers.']},
+zh:{type:'展会',date:'2026年7月15日至17日｜中国上海',t:'Fastmind GmbH 参加2026年上海国际压铸暨有色铸造展',sub:'连接先进制造技术与国际工业市场',body:['Fastmind GmbH 于2026年7月15日至17日参加了在上海举办的第二十届上海国际压铸暨有色铸造展。','此次展会集中展示了创新压铸技术、有色金属、轻量化材料、精密零部件及先进制造设备，为国际工业技术交流提供了专业平台。','我们的活动重点围绕优质生产合作伙伴开发、工业产品国际采购以及金属加工行业的新商业合作机会展开。','Fastmind GmbH 致力于促进制造商、技术供应商与国际工业客户之间的深度合作。']}}
+];
+const FM_UI={
+de:{explore:'Mehr erfahren →',read:'Weiterlesen →',overview:'Überblick',areas:'Schwerpunkte',services:'Unsere Leistungen',voc:'Berufsausbildung (Duale Ausbildung)',gallery:'Einblicke',discuss:'Lassen Sie uns über Ihr Projekt sprechen',discuss_sub:'Die richtigen Partner verbinden. Nachhaltige Werte schaffen.',contact:'Kontakt aufnehmen →',back:'← Zurück zu den Projekten',back_news:'← Zurück zu Aktuelles',home:'Start',projects:'Projekte',news:'Aktuelles',
+f_name:'Name',f_email:'E-Mail',f_phone:'Telefon',f_message:'Ihre Nachricht',f_send:'Nachricht senden',f_intro:'Hinterlassen Sie uns eine Nachricht – wir melden uns zeitnah bei Ihnen.'},
+en:{explore:'Explore more →',read:'Read more →',overview:'Overview',areas:'Areas of Focus',services:'Our Services',voc:'Vocational training (Duale Ausbildung)',gallery:'Impressions',discuss:'Let’s Discuss Your Project',discuss_sub:'Connecting the right partners. Creating lasting value.',contact:'Contact us →',back:'← Back to Selected Projects',back_news:'← Back to News',home:'Home',projects:'Projects',news:'News',
+f_name:'Name',f_email:'Email',f_phone:'Phone',f_message:'Your message',f_send:'Send message',f_intro:'Leave us a message – we will get back to you shortly.'},
+zh:{explore:'了解更多 →',read:'阅读更多 →',overview:'业务概述',areas:'核心业务领域',services:'我们的服务',voc:'职业教育（双元制）',gallery:'活动掠影',discuss:'欢迎洽谈您的项目',discuss_sub:'连接合适的伙伴，创造长久价值。',contact:'联系我们 →',back:'← 返回精选项目',back_news:'← 返回最新动态',home:'首页',projects:'项目',news:'最新动态',
+f_name:'姓名',f_email:'电子邮箱',f_phone:'电话',f_message:'您的留言',f_send:'发送留言',f_intro:'请给我们留言，我们会尽快与您联系。'}
+};
+Object.assign(copy.de,{nav_news:'AKTUELLES',news_title:'Aktuelles & Veranstaltungen',news_intro:'Einblicke in unsere internationalen Aktivitäten und Branchenengagements.',projects_intro:'Märkte, Branchen und Menschen verbinden.',
+ sv1_title:'Internationale Unternehmensberatung',sv1_tag:'Von der Strategie zur Umsetzung.',sv1_body:'Wir begleiten Unternehmen und Institutionen bei internationalen Kontakten, Marktzugang, Geschäftsentwicklung, Partnersuche und der Umsetzung grenzüberschreitender Projekte.'});
+Object.assign(copy.en,{nav_news:'NEWS',news_title:'News & Events',news_intro:'Insights into our international activities and industry engagements.',projects_intro:'Connecting industries, markets and people.',
+ sv1_title:'International Business Consulting',sv1_tag:'From strategy to implementation.',sv1_body:'We support companies and institutions with international contacts, market access, business development, partner searches and the implementation of cross-border projects.'});
+Object.assign(copy.zh,{nav_news:'最新动态',news_title:'新闻与活动',news_intro:'国际商务活动与合作动态。',projects_intro:'连接产业、市场与人。',
+ sv1_title:'国际商务咨询',sv1_tag:'从战略到落实。',sv1_body:'我们协助企业和机构建立国际联系、进入国际市场、发展业务、寻找合作伙伴，并落实跨境项目。'});
+let fmLang='de';
+function fmEsc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function fmL(o){return o[fmLang]||o.en;}
+function fmDot(){return fmLang==='zh'?'。':'.';}
+function fmList(arr,cls){return '<ul class="'+cls+'">'+arr.map(function(a){return '<li>'+fmEsc(a)+'</li>';}).join('')+'</ul>';}
+function fmCards(){
+  var ui=FM_UI[fmLang];
+  [].forEach.call(document.querySelectorAll('[data-fm-proj]'),function(a){var p=FM_PROJECTS.filter(function(x){return x.id===a.getAttribute('data-fm-proj');})[0];if(p){a.textContent=fmL(p).t;}});
+  var g=document.getElementById('fm-project-grid');
+  if(g){g.innerHTML=FM_PROJECTS.map(function(p){var c=fmL(p);return '<a class="fm-card" href="#projekt-'+p.id+'"><div class="fm-card-img" style="background-image:url(\''+FM_IMG[p.id]+'\')"></div><div class="fm-card-body"><span class="fm-card-no">'+p.no+'</span><h3>'+fmEsc(c.t)+'</h3><p>'+fmEsc(c.tag)+'</p><span class="fm-more">'+ui.explore+'</span></div></a>';}).join('');}
+  var n=document.getElementById('fm-news-grid');
+  if(n){n.innerHTML=FM_NEWS.map(function(x){var c=fmL(x);return '<a class="fm-card fm-news-card" href="#news-'+x.id+'"><div class="fm-card-img" style="background-image:url(\''+FM_IMG[x.img]+'\')"></div><div class="fm-card-body"><span class="fm-card-no">'+fmEsc(c.type)+' · '+fmEsc(c.date)+'</span><h3>'+fmEsc(c.t)+'</h3><p>'+fmEsc(c.sub)+fmDot()+'</p><span class="fm-more">'+ui.read+'</span></div></a>';}).join('');}
+}
+function fmOpen(kind,id){
+  var box=document.getElementById('fm-detail'),body=document.getElementById('fm-detail-body');
+  if(!box||!body)return false;
+  var ui=FM_UI[fmLang],h='',title='';
+  if(kind==='projekt'){
+    var p=FM_PROJECTS.filter(function(x){return x.id===id;})[0];if(!p)return false;var c=fmL(p);title=c.t;
+    h+='<header class="fm-hero" style="background-image:url(\''+FM_IMG[p.id]+'\')"><div class="container"><div class="fm-crumb"><a href="#top">'+ui.home+'</a> / <a href="#projects">'+ui.projects+'</a> / '+fmEsc(c.t)+'</div><span class="eyebrow">'+p.no+' — '+fmEsc(c.t)+'</span><h2 class="fm-title">'+fmEsc(c.tag)+'</h2><p class="fm-lead">'+fmEsc(c.lead)+'</p></div></header>';
+    h+='<div class="container"><div class="fm-sections"><div class="fm-block"><h3>'+ui.overview+'</h3>'+c.ov.map(function(t){return '<p>'+fmEsc(t)+'</p>';}).join('')+'</div><div class="fm-block"><h3>'+ui.areas+'</h3>'+fmList(c.areas,'fm-chips')+'</div></div>';
+    h+='<div class="fm-block fm-wide"><h3>'+ui.services+'</h3>'+fmList(c.serv,'fm-list')+'</div>';
+    if(c.voc){h+='<div class="fm-block fm-wide"><h3>'+ui.voc+'</h3>'+fmList(c.voc,'fm-list')+'</div>';}
+    if(p.id==='education'){
+      h+='<div class="fm-block fm-wide"><h3>'+ui.gallery+'</h3><div class="fm-gallery">'+FM_EDU_GALLERY.map(function(g){var cap=fmEsc(c.cap[g.cap]);return '<figure><img decoding="async" src="'+g.src+'" alt="'+cap+'" loading="lazy" onerror="this.parentNode.remove()"><figcaption>'+cap+'</figcaption></figure>';}).join('')+'</div></div>';
+      if(c.closing){h+='<p class="fm-closing">'+fmEsc(c.closing)+'</p>';}
+    }
+    h+='<div class="fm-cta"><div><h3>'+ui.discuss+'</h3><p>'+ui.discuss_sub+'</p></div><a class="btn btn-primary" href="#contact">'+ui.contact+'</a></div><a class="fm-back" href="#projects">'+ui.back+'</a></div>';
+  } else {
+    var x=FM_NEWS.filter(function(n){return n.id===id;})[0];if(!x)return false;var d=fmL(x);title=d.t;
+    h+='<header class="fm-hero" style="background-image:url(\''+FM_IMG[x.img]+'\')"><div class="container"><div class="fm-crumb"><a href="#top">'+ui.home+'</a> / <a href="#news">'+ui.news+'</a></div><span class="eyebrow">'+fmEsc(d.type)+' · '+fmEsc(d.date)+'</span><h2 class="fm-title">'+fmEsc(d.t)+'</h2><p class="fm-lead">'+fmEsc(d.sub)+'</p></div></header>';
+    h+='<div class="container"><div class="fm-news-body">'+d.body.map(function(t){return '<p>'+fmEsc(t)+'</p>';}).join('')+'</div>';
+    h+='<div class="fm-cta"><div><h3>'+ui.discuss+'</h3><p>'+ui.discuss_sub+'</p></div><a class="btn btn-primary" href="#contact">'+ui.contact+'</a></div><a class="fm-back" href="#news">'+ui.back_news+'</a></div>';
+  }
+  body.innerHTML=h;box.hidden=false;box.scrollTop=0;document.documentElement.classList.add('fm-lock');
+  document.title=title+' | Fastmind GmbH';
+  return true;
+}
+function fmClose(){var box=document.getElementById('fm-detail');if(box&&!box.hidden){box.hidden=true;document.documentElement.classList.remove('fm-lock');try{document.title=pageMeta[fmLang].title;}catch(e){}}}
+function fmRoute(){
+  var m=location.hash.match(/^#(projekt|news)-(.+)$/);
+  if(m&&fmOpen(m[1],m[2]))return;
+  if(/^#(impressum|datenschutz)$/.test(location.hash)&&fmLegal(location.hash.slice(1)))return;
+  fmClose();
+  var t=location.hash.length>1&&document.getElementById(location.hash.slice(1));
+  if(t){setTimeout(function(){t.scrollIntoView();},0);}
+}
+function fmForm(){
+  var ui=FM_UI[fmLang];
+  var pv=document.getElementById('fm-form-privacy');if(pv){pv.innerHTML=FM_UI2[fmLang].privacy;}var intro=document.getElementById('fm-form-intro');if(intro){intro.textContent=ui.f_intro;}
+  var f=document.querySelector('#fm-form-slot .elementor-form');if(!f)return;
+  [['name','f_name'],['email','f_email'],['phone','f_phone'],['message','f_message']].forEach(function(k){
+    var g=f.querySelector('.elementor-field-group-'+k[0]);if(!g)return;
+    var l=g.querySelector('label');if(l){l.textContent=ui[k[1]];}
+    var i=g.querySelector('input,textarea');if(i){i.setAttribute('placeholder',ui[k[1]]);}
+  });
+  var b=f.querySelector('.elementor-button-text');if(b){b.textContent=ui.f_send;}
+}
+function fmMountForm(){
+  var slot=document.getElementById('fm-form-slot');var w=document.querySelector('.elementor-widget-form');
+  if(slot&&w&&!slot.contains(w)){slot.appendChild(w);}
+  fmForm();
+}
+function fmRender(lang){
+  fmLang=copy[lang]?lang:'de';fmCards();fmForm();
+  var m=location.hash.match(/^#(projekt|news)-(.+)$/);if(m){fmOpen(m[1],m[2]);}else if(/^#(impressum|datenschutz)$/.test(location.hash)){fmLegal(location.hash.slice(1));}
+}
+window.addEventListener('hashchange',fmRoute);
+function fmHead(){var hd=document.querySelector('.site-header');if(!hd)return;var hr=hd.getBoundingClientRect();document.documentElement.style.setProperty('--fm-head',Math.ceil(hr.bottom)+'px');document.documentElement.style.setProperty('--fm-top',Math.max(0,Math.floor(hr.top))+'px');}
+window.addEventListener('resize',fmHead);window.addEventListener('load',fmHead);
+function fmInit(){fmHead();fmMountForm();fmRoute();}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',fmInit);}else{setTimeout(fmInit,0);}
+
+function fmTodo(t){return '<mark class="fm-todo">['+t+']</mark>';}
+/* Firmendaten fuer Impressum/Datenschutz – hier eintragen, erscheinen in allen Sprachen. Leer = gelber Platzhalter. */
+const FM_CO={addr_ok:false,md:'',phone:'',vat:'',resp:'',host:'',logs:''};
+const FM_HINT={de:{add:'bitte ergänzen',addr:'Adresse bitte bestätigen',md:'Name der Geschäftsführung',phone:'Telefonnummer',vat:'USt-IdNr.',resp:'Name',host:'Hosting-Anbieter mit Anschrift',logs:'Speicherdauer, z. B. 7 Tage'},
+en:{add:'please add',addr:'please confirm address',md:'name of managing director',phone:'phone number',vat:'VAT ID',resp:'name',host:'hosting provider and address',logs:'retention period, e.g. 7 days'},
+zh:{add:'请补充',addr:'请确认地址',md:'总经理姓名',phone:'电话号码',vat:'增值税识别号',resp:'姓名',host:'主机服务商及地址',logs:'保存期限，例如7天'}};
+function fmV(k){var h=FM_HINT[fmLang]||FM_HINT.de;return FM_CO[k]?fmEsc(FM_CO[k]):fmTodo(h.add+': '+h[k]);}
+function fmAddr(){var h=FM_HINT[fmLang]||FM_HINT.de;return 'Brehmstr. 56<br>40239 Düsseldorf<br>'+({de:'Deutschland',en:'Germany',zh:'德国'}[fmLang]||'Deutschland')+(FM_CO.addr_ok?'':' '+fmTodo(h.addr));}
+const FM_MAIL='<a href="mailto:info@fast-mind.com">info@fast-mind.com</a>';
+function fmLegalContent(id){
+ var l=fmLang;
+ if(id==='impressum'){
+  if(l==='en')return {t:'Legal Notice',html:[
+'<h3>Information pursuant to § 5 of the German Digital Services Act (DDG)</h3><p><strong>Fastmind GmbH</strong><br>'+fmAddr()+'</p>',
+'<h3>Represented by</h3><p>Managing Director: '+fmV('md')+'</p>',
+'<h3>Contact</h3><p>Phone: '+fmV('phone')+'<br>Email: '+FM_MAIL+'</p>',
+'<h3>Commercial register</h3><p>Register court: Düsseldorf Local Court (Amtsgericht Düsseldorf)<br>Registration number: HRB 71235</p>',
+'<h3>VAT identification number</h3><p>VAT ID pursuant to § 27a of the German VAT Act: '+fmV('vat')+'</p>',
+'<h3>Responsible for content pursuant to § 18(2) MStV</h3><p>'+fmV('resp')+'<br>Address as above</p>',
+'<h3>Consumer dispute resolution</h3><p>We are neither willing nor obliged to participate in dispute resolution proceedings before a consumer arbitration board.</p>',
+'<h3>Liability for content</h3><p>The content of this website has been prepared with the greatest possible care. However, we cannot guarantee that it is accurate, complete or up to date. As a service provider, we are responsible for our own content on these pages under the general laws.</p>',
+'<h3>Liability for links</h3><p>This website may contain links to external third-party websites over whose content we have no influence. The respective provider or operator is always responsible for such content. If we become aware of any legal infringements, we will remove such links immediately.</p>',
+'<h3>Copyright</h3><p>The content, texts, images and graphics published on this website are subject to German copyright law. Any use beyond the limits of copyright law requires the prior written consent of Fastmind GmbH or the respective rights holder.</p><p>Image credits: background photos in the header and contact section: Unsplash (unsplash.com).</p>'].join('')};
+  if(l==='zh')return {t:'法律声明',html:[
+'<h3>根据德国《数字服务法》（DDG）第5条提供的信息</h3><p><strong>Fastmind GmbH</strong><br>'+fmAddr()+'</p>',
+'<h3>代表人</h3><p>总经理：'+fmV('md')+'</p>',
+'<h3>联系方式</h3><p>电话：'+fmV('phone')+'<br>电子邮箱：'+FM_MAIL+'</p>',
+'<h3>商业登记</h3><p>登记法院：杜塞尔多夫地方法院（Amtsgericht Düsseldorf）<br>登记号：HRB 71235</p>',
+'<h3>增值税识别号</h3><p>依据德国《增值税法》第27a条的增值税识别号：'+fmV('vat')+'</p>',
+'<h3>内容负责人（依据德国《州际媒体条约》第18条第2款）</h3><p>'+fmV('resp')+'<br>地址同上</p>',
+'<h3>消费者争议解决</h3><p>我们不愿意也没有义务参加消费者调解机构的争议解决程序。</p>',
+'<h3>内容责任</h3><p>本网站内容经过精心编制，但我们不对内容的准确性、完整性和时效性作任何保证。作为服务提供者，我们依据一般法律对本网站上的自有内容负责。</p>',
+'<h3>链接责任</h3><p>本网站可能包含指向第三方外部网站的链接，我们对其内容没有影响力。该等内容始终由相应的提供者或运营者负责。一旦发现侵权行为，我们将立即删除相关链接。</p>',
+'<h3>版权</h3><p>本网站发布的内容、文字、图片和图形受德国版权法保护。超出版权法许可范围的任何使用，均须事先获得 Fastmind GmbH 或相应权利人的书面同意。</p><p>图片来源：页首及联系区域背景图片来自 Unsplash（unsplash.com）。</p>'].join('')};
+  return {t:'Impressum',html:[
+'<h3>Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</h3><p><strong>Fastmind GmbH</strong><br>'+fmAddr()+'</p>',
+'<h3>Vertreten durch</h3><p>Geschäftsführung: '+fmV('md')+'</p>',
+'<h3>Kontakt</h3><p>Telefon: '+fmV('phone')+'<br>E-Mail: '+FM_MAIL+'</p>',
+'<h3>Registereintrag</h3><p>Registergericht: Amtsgericht Düsseldorf<br>Registernummer: HRB 71235</p>',
+'<h3>Umsatzsteuer-Identifikationsnummer</h3><p>USt-IdNr. gemäß § 27a Umsatzsteuergesetz: '+fmV('vat')+'</p>',
+'<h3>Verantwortlich für den Inhalt gemäß § 18 Abs. 2 MStV</h3><p>'+fmV('resp')+'<br>Anschrift wie oben</p>',
+'<h3>Verbraucherstreitbeilegung</h3><p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>',
+'<h3>Haftung für Inhalte</h3><p>Die Inhalte dieser Website wurden mit größtmöglicher Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich.</p>',
+'<h3>Haftung für Links</h3><p>Diese Website kann Links zu externen Websites Dritter enthalten, auf deren Inhalte wir keinen Einfluss haben. Für diese fremden Inhalte ist stets der jeweilige Anbieter oder Betreiber verantwortlich. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.</p>',
+'<h3>Urheberrecht</h3><p>Die auf dieser Website veröffentlichten Inhalte, Texte, Bilder und Grafiken unterliegen dem deutschen Urheberrecht. Jede Verwertung außerhalb der Grenzen des Urheberrechts bedarf der vorherigen schriftlichen Zustimmung der Fastmind GmbH bzw. der jeweiligen Rechteinhaber.</p><p>Bildnachweis: Hintergrundfotos im Kopf- und Kontaktbereich: Unsplash (unsplash.com).</p>'].join('')};
+ }
+ if(l==='en')return {t:'Privacy Policy',html:[
+'<h3>1. Controller</h3><p>The controller responsible for data processing on this website is:<br><strong>Fastmind GmbH</strong>, Brehmstr. 56, 40239 Düsseldorf, Germany'+(FM_CO.addr_ok?'':' '+fmTodo(FM_HINT.en.addr))+'<br>Phone: '+fmV('phone')+'<br>Email: '+FM_MAIL+'</p>',
+'<h3>2. Overview</h3><p>We only process personal data to the extent necessary to provide this website and to handle your enquiries. We do not use any analytics or tracking tools, and no advertising cookies.</p>',
+'<h3>3. Hosting and server log files</h3><p>This website is hosted by '+fmV('host')+'. When you visit the website, information transmitted by your browser is recorded automatically: IP address, date and time of access, page requested, referrer URL, and browser and operating system.</p><p>This processing serves the technical delivery, stability and security of the website. The legal basis is Art. 6(1)(f) GDPR; our legitimate interest lies in the secure and error-free operation of the website. Log files are deleted after '+fmV('logs')+'. A data processing agreement pursuant to Art. 28 GDPR is in place with the hosting provider.</p>',
+'<h3>4. Contact form and contact by email</h3><p>If you contact us via the contact form or by email, we process your details (name, email address, phone number and your message) in order to handle your enquiry. Entries made in the contact form are sent to us by email and are also stored in the database of this website.</p><p>The legal basis is Art. 6(1)(b) GDPR where your enquiry relates to a contract or pre-contractual measures, and otherwise Art. 6(1)(f) GDPR; our legitimate interest lies in responding to your enquiry. We delete your data as soon as it is no longer required for this purpose, unless statutory retention obligations apply.</p>',
+'<h3>5. Storage of your language setting</h3><p>The language you select (German, English or Chinese) is stored in your browser’s local storage so that the website appears in the same language on your next visit. This information remains in your browser and is not transmitted to us. Storage is necessary for the function you requested (§ 25(2) no. 2 TDDDG). You can delete it at any time via your browser settings.</p>',
+'<h3>6. Fonts and images</h3><p>Fonts and images are loaded directly from our own server. No connection is established to Google or any other third-party provider.</p>',
+'<h3>7. Links to social networks</h3><p>Where we link to our profiles on social networks, these are simple links. A connection to the respective provider is only established when you click the link; from then on, that provider’s privacy policy applies.</p>',
+'<h3>8. SSL/TLS encryption</h3><p>For security reasons, this website uses SSL/TLS encryption. You can recognise an encrypted connection by “https://” in your browser’s address bar.</p>',
+'<h3>9. Your rights</h3><p>You have the right of access (Art. 15 GDPR), rectification (Art. 16 GDPR), erasure (Art. 17 GDPR), restriction of processing (Art. 18 GDPR) and data portability (Art. 20 GDPR). You may withdraw any consent you have given at any time with effect for the future (Art. 7(3) GDPR).</p><p><strong>Right to object:</strong> Where we process data on the basis of Art. 6(1)(f) GDPR, you may object at any time on grounds relating to your particular situation (Art. 21 GDPR).</p><p>You also have the right to lodge a complaint with a data protection supervisory authority, for example the State Commissioner for Data Protection and Freedom of Information of North Rhine-Westphalia, Kavalleriestraße 2–4, 40213 Düsseldorf, Germany.</p><p>For all data protection matters, you can reach us at '+FM_MAIL+'.</p>',
+'<p class="fm-legal-date">Last updated: November 2026</p>'].join('')};
+ if(l==='zh')return {t:'隐私政策',html:[
+'<h3>1. 数据控制者</h3><p>本网站数据处理的负责方为：<br><strong>Fastmind GmbH</strong>，Brehmstr. 56, 40239 Düsseldorf，德国'+(FM_CO.addr_ok?'':' '+fmTodo(FM_HINT.zh.addr))+'<br>电话：'+fmV('phone')+'<br>电子邮箱：'+FM_MAIL+'</p>',
+'<h3>2. 概述</h3><p>我们仅在提供本网站及处理您的咨询所必需的范围内处理个人数据。我们不使用任何分析或跟踪工具，也不使用广告 Cookie。</p>',
+'<h3>3. 网站托管与服务器日志</h3><p>本网站由'+fmV('host')+'托管。访问本网站时，系统会自动记录您的浏览器传输的信息：IP 地址、访问日期和时间、所访问的页面、来源网址以及浏览器和操作系统。</p><p>上述处理用于网站的技术交付、稳定运行和安全保障。法律依据为《通用数据保护条例》（GDPR）第6条第1款f项；我们的正当利益在于网站安全、无故障地运行。日志文件将在'+fmV('logs')+'后删除。我们已与托管服务商依据 GDPR 第28条签订数据处理协议。</p>',
+'<h3>4. 联系表单及电子邮件联系</h3><p>当您通过联系表单或电子邮件与我们联系时，我们会处理您提供的信息（姓名、电子邮箱、电话号码及留言内容），以便处理您的咨询。联系表单中填写的内容将通过电子邮件发送给我们，并同时保存在本网站的数据库中。</p><p>如您的咨询与合同或合同前措施相关，法律依据为 GDPR 第6条第1款b项；其他情况下为 GDPR 第6条第1款f项，我们的正当利益在于答复您的咨询。一旦相关数据不再为此目的所需，且不存在法定保存义务，我们将予以删除。</p>',
+'<h3>5. 语言设置的保存</h3><p>您所选择的语言（德语、英语或中文）将保存在您浏览器的本地存储（localStorage）中，以便您下次访问时网站以相同语言显示。该信息仅保留在您的浏览器中，不会传输给我们。此项存储为实现您所请求的功能所必需（德国《电信与数字服务数据保护法》TDDDG 第25条第2款第2项）。您可随时通过浏览器设置将其删除。</p>',
+'<h3>6. 字体与图片</h3><p>字体和图片均直接从我们自己的服务器加载，不会与 Google 或其他第三方服务商建立连接。</p>',
+'<h3>7. 社交网络链接</h3><p>如我们链接至我们在社交网络上的主页，该等链接仅为普通链接。只有在您点击链接后，才会与相应服务商建立连接；此后适用该服务商的隐私政策。</p>',
+'<h3>8. SSL/TLS 加密</h3><p>出于安全考虑，本网站使用 SSL/TLS 加密。您可以通过浏览器地址栏中的“https://”识别加密连接。</p>',
+'<h3>9. 您的权利</h3><p>您享有访问权（GDPR 第15条）、更正权（第16条）、删除权（第17条）、限制处理权（第18条）及数据可携带权（第20条）。您可随时撤回已作出的同意，撤回对将来生效（GDPR 第7条第3款）。</p><p><strong>反对权：</strong>对于我们依据 GDPR 第6条第1款f项进行的数据处理，您可基于与您特殊情况相关的理由随时提出反对（GDPR 第21条）。</p><p>您还有权向数据保护监管机构投诉，例如：北莱茵-威斯特法伦州数据保护与信息自由专员，Kavalleriestraße 2–4, 40213 Düsseldorf，德国。</p><p>如有任何数据保护相关事宜，请通过 '+FM_MAIL+' 与我们联系。</p>',
+'<p class="fm-legal-date">更新日期：2026年11月</p>'].join('')};
+ return {t:'Datenschutzerklärung',html:[
+'<h3>1. Verantwortlicher</h3><p>Verantwortlich für die Datenverarbeitung auf dieser Website ist:<br><strong>Fastmind GmbH</strong>, Brehmstr. 56, 40239 Düsseldorf'+(FM_CO.addr_ok?'':' '+fmTodo(FM_HINT.de.addr))+'<br>Telefon: '+fmV('phone')+'<br>E-Mail: '+FM_MAIL+'</p>',
+'<h3>2. Überblick</h3><p>Wir verarbeiten personenbezogene Daten nur, soweit dies für die Bereitstellung dieser Website und die Bearbeitung Ihrer Anfragen erforderlich ist. Wir setzen keine Analyse- oder Tracking-Werkzeuge und keine Werbe-Cookies ein.</p>',
+'<h3>3. Hosting und Server-Logfiles</h3><p>Diese Website wird gehostet bei '+fmV('host')+'. Beim Aufruf der Website werden automatisch Informationen erfasst, die Ihr Browser übermittelt: IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite, Referrer-URL sowie Browser und Betriebssystem.</p><p>Die Verarbeitung dient der technischen Auslieferung, der Stabilität und der Sicherheit der Website. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt im sicheren und fehlerfreien Betrieb der Website. Die Logfiles werden nach '+fmV('logs')+' gelöscht. Mit dem Hosting-Anbieter besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO.</p>',
+'<h3>4. Kontaktformular und Kontakt per E-Mail</h3><p>Wenn Sie uns über das Kontaktformular oder per E-Mail kontaktieren, verarbeiten wir Ihre Angaben (Name, E-Mail-Adresse, Telefonnummer und Ihre Nachricht), um Ihre Anfrage zu bearbeiten. Die Eingaben aus dem Kontaktformular werden per E-Mail an uns übermittelt und zusätzlich in der Datenbank dieser Website gespeichert.</p><p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit Ihre Anfrage mit einem Vertrag oder vorvertraglichen Maßnahmen zusammenhängt, im Übrigen Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in der Beantwortung Ihrer Anfrage. Wir löschen Ihre Daten, sobald sie für die Bearbeitung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>',
+'<h3>5. Speicherung Ihrer Spracheinstellung</h3><p>Die von Ihnen gewählte Sprache (Deutsch, Englisch oder Chinesisch) wird im lokalen Speicher Ihres Browsers (localStorage) abgelegt, damit die Website beim nächsten Besuch in derselben Sprache erscheint. Diese Information verbleibt in Ihrem Browser und wird nicht an uns übermittelt. Die Speicherung ist für die von Ihnen gewünschte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Sie können sie jederzeit über die Einstellungen Ihres Browsers löschen.</p>',
+'<h3>6. Schriftarten und Bilder</h3><p>Schriftarten und Bilder werden direkt von unserem eigenen Server geladen. Es wird dabei keine Verbindung zu Google oder anderen Drittanbietern aufgebaut.</p>',
+'<h3>7. Links zu sozialen Netzwerken</h3><p>Soweit wir auf unsere Profile in sozialen Netzwerken verlinken, handelt es sich um einfache Links. Eine Verbindung zum jeweiligen Anbieter entsteht erst, wenn Sie den Link anklicken; ab dann gelten die Datenschutzbestimmungen dieses Anbieters.</p>',
+'<h3>8. SSL- bzw. TLS-Verschlüsselung</h3><p>Diese Website nutzt aus Sicherheitsgründen eine SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie an „https://“ in der Adresszeile Ihres Browsers.</p>',
+'<h3>9. Ihre Rechte</h3><p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16 DSGVO), Löschung (Art. 17 DSGVO), Einschränkung der Verarbeitung (Art. 18 DSGVO) und Datenübertragbarkeit (Art. 20 DSGVO). Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen (Art. 7 Abs. 3 DSGVO).</p><p><strong>Widerspruchsrecht:</strong> Soweit wir Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO verarbeiten, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen (Art. 21 DSGVO).</p><p>Sie haben außerdem das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, zum Beispiel bei der Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen, Kavalleriestraße 2–4, 40213 Düsseldorf.</p><p>Für alle Anliegen zum Datenschutz erreichen Sie uns unter '+FM_MAIL+'.</p>',
+'<p class="fm-legal-date">Stand: November 2026</p>'].join('')};
+}
+
+Object.assign(copy.de,{legal_imprint:'Impressum',legal_privacy:'Datenschutz'});
+Object.assign(copy.en,{legal_imprint:'Legal Notice',legal_privacy:'Privacy Policy'});
+Object.assign(copy.zh,{legal_imprint:'法律声明',legal_privacy:'隐私政策'});
+const FM_UI2={de:{note:'',privacy:'Mit dem Absenden werden Ihre Angaben zur Bearbeitung Ihrer Anfrage verarbeitet. Weitere Informationen finden Sie in unserer <a href="#datenschutz">Datenschutzerklärung</a>.'},
+en:{note:'In case of doubt, the German version is legally binding.',privacy:'By submitting the form, your details will be processed to handle your enquiry. For more information, see our <a href="#datenschutz">Privacy Policy</a>.'},
+zh:{note:'如有歧义，以德语版本为准。',privacy:'提交表单后，您的信息将用于处理您的咨询。详情请参阅我们的<a href="#datenschutz">隐私政策</a>。'}};
+function fmLegal(id){
+  var box=document.getElementById('fm-detail'),body=document.getElementById('fm-detail-body');var L2=fmLegalContent(id);
+  if(!box||!body||!L2)return false;
+  var ui=FM_UI[fmLang],n=FM_UI2[fmLang].note;
+  body.innerHTML='<header class="fm-hero fm-hero-plain"><div class="container"><div class="fm-crumb"><a href="#top">'+ui.home+'</a> / '+L2.t+'</div><h2 class="fm-title">'+L2.t+'</h2>'+(n?'<p class="fm-lead">'+n+'</p>':'')+'</div></header><div class="container"><div class="fm-legal">'+L2.html+'</div><a class="fm-back" href="#top">← '+ui.home+'</a></div>';
+  box.hidden=false;box.scrollTop=0;document.documentElement.classList.add('fm-lock');document.title=L2.t+' | Fastmind GmbH';
+  return true;
+}
+
+    const pageMeta={
+      de:{title:'Fastmind GmbH | Aus Chancen werden langfristige Partnerschaften',description:'Fastmind GmbH begleitet internationale Projekte mit lokaler Expertise, verlässlichen Netzwerken und praktischer Umsetzung.',nav:'Hauptnavigation',language:'Sprache wählen'},
+      en:{title:'Fastmind GmbH | Turning Opportunities into Lasting Partnerships',description:'Fastmind GmbH supports international projects with local expertise, reliable networks and practical delivery.',nav:'Main navigation',language:'Choose language'},
+      zh:{title:'Fastmind GmbH | 把握机遇，建立长久伙伴关系',description:'Fastmind GmbH 凭借本地专长、可靠网络和务实执行支持国际项目。',nav:'主导航',language:'选择语言'}
+    };
+    const languageButtons=[...document.querySelectorAll('[data-lang]')];
+    const translatable=[...document.querySelectorAll('[data-i18n]')];
+    function setLanguage(lang){
+      const selected=copy[lang]?lang:'de';
+      document.documentElement.lang=selected==='zh'?'zh-CN':selected;
+      document.title=pageMeta[selected].title;
+      document.querySelector('meta[name="description"]')?.setAttribute('content',pageMeta[selected].description);
+      document.querySelector('.nav-links')?.setAttribute('aria-label',pageMeta[selected].nav);
+      document.querySelector('.lang-switch')?.setAttribute('aria-label',pageMeta[selected].language);
+      translatable.forEach(node=>{const value=copy[selected][node.dataset.i18n];if(value!==undefined)node.innerHTML=value});
+      languageButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.lang===selected)));
+      fmRender(selected);try{localStorage.setItem('fastmind-language',selected)}catch(error){}
+    }
+    languageButtons.forEach(button=>button.addEventListener('click',()=>setLanguage(button.dataset.lang)));
+    const menuButton=document.querySelector('.menu-toggle');const navArea=document.getElementById('nav-area');
+    menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')!=='true';menuButton.setAttribute('aria-expanded',String(open));navArea.classList.toggle('open',open)});
+    document.querySelectorAll('.nav-links a').forEach(link=>link.addEventListener('click',()=>{navArea.classList.remove('open');menuButton.setAttribute('aria-expanded','false')}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    let savedLanguage='de';try{savedLanguage=localStorage.getItem('fastmind-language')||'de'}catch(error){}setLanguage(savedLanguage);
+  </script>
+  
+<script>
+(function(){var f=document.getElementById("fm-mail-form");if(!f)return;
+f.addEventListener("submit",function(e){e.preventDefault();
+if(!f.reportValidity())return;
+var v=function(n){return (f.elements[n].value||"").trim();};
+var body="Name: "+v("name")+"\nE-Mail: "+v("email")+"\nTelefon: "+v("phone")+"\n\n"+v("message");
+location.href="mailto:info@fast-mind.com?subject="+encodeURIComponent("Anfrage über fast-mind.com")+"&body="+encodeURIComponent(body);});})();
+</script>
+</body>
+</html>
