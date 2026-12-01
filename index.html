@@ -123,6 +123,8 @@
 .nav-links a{font-size:.8125rem}
 .service-dropdown a{font-size:.875rem;line-height:1.35}
 @media(min-width:1181px){.service-dropdown{min-width:310px}}
+.fm-form-status{margin:.9rem 0 0;font-weight:600;color:#fff;min-height:1.2em}
+.fm-form-slot .elementor-button[disabled]{opacity:.6;cursor:wait}
 .fm-form-slot .elementor-button{border:0;border-radius:6px;padding:.8rem 1.6rem;font-weight:700;cursor:pointer;color:#0b1f33}
 </style>
 </head>
@@ -458,7 +460,7 @@ function fmLegalContent(id){
 '<h3>1. Controller</h3><p>The controller responsible for data processing on this website is:<br><strong>Fastmind GmbH</strong>, Brehmstr. 56, 40239 Düsseldorf, Germany'+(FM_CO.addr_ok?'':' '+fmTodo(FM_HINT.en.addr))+'<br>Phone: '+fmV('phone')+'<br>Email: '+FM_MAIL+'</p>',
 '<h3>2. Overview</h3><p>We only process personal data to the extent necessary to provide this website and to handle your enquiries. We do not use any analytics or tracking tools, and no advertising cookies.</p>',
 '<h3>3. Hosting and server log files</h3><p>This website is hosted by '+fmV('host')+'. When you visit the website, information transmitted by your browser is recorded automatically: IP address, date and time of access, page requested, referrer URL, and browser and operating system.</p><p>This processing serves the technical delivery, stability and security of the website. The legal basis is Art. 6(1)(f) GDPR; our legitimate interest lies in the secure and error-free operation of the website. Log files are deleted after '+fmV('logs')+'. A data processing agreement pursuant to Art. 28 GDPR is in place with the hosting provider.</p>',
-'<h3>4. Contact form and contact by email</h3><p>If you contact us via the contact form or by email, we process your details (name, email address, phone number and your message) in order to handle your enquiry. Entries made in the contact form are sent to us by email and are also stored in the database of this website.</p><p>The legal basis is Art. 6(1)(b) GDPR where your enquiry relates to a contract or pre-contractual measures, and otherwise Art. 6(1)(f) GDPR; our legitimate interest lies in responding to your enquiry. We delete your data as soon as it is no longer required for this purpose, unless statutory retention obligations apply.</p>',
+'<h3>4. Contact form and contact by email</h3><p>If you contact us via the contact form or by email, we process your details (name, email address, phone number and your message) in order to handle your enquiry. Entries made in the contact form are sent to us by email via the service FormSubmit (formsubmit.co); they are not stored on this website itself.</p><p>The legal basis is Art. 6(1)(b) GDPR where your enquiry relates to a contract or pre-contractual measures, and otherwise Art. 6(1)(f) GDPR; our legitimate interest lies in responding to your enquiry. We delete your data as soon as it is no longer required for this purpose, unless statutory retention obligations apply.</p>',
 '<h3>5. Storage of your language setting</h3><p>The language you select (German, English or Chinese) is stored in your browser’s local storage so that the website appears in the same language on your next visit. This information remains in your browser and is not transmitted to us. Storage is necessary for the function you requested (§ 25(2) no. 2 TDDDG). You can delete it at any time via your browser settings.</p>',
 '<h3>6. Fonts and images</h3><p>Fonts and images are loaded directly from our own server. No connection is established to Google or any other third-party provider.</p>',
 '<h3>7. Links to social networks</h3><p>Where we link to our profiles on social networks, these are simple links. A connection to the respective provider is only established when you click the link; from then on, that provider’s privacy policy applies.</p>',
@@ -469,7 +471,7 @@ function fmLegalContent(id){
 '<h3>1. 数据控制者</h3><p>本网站数据处理的负责方为：<br><strong>Fastmind GmbH</strong>，Brehmstr. 56, 40239 Düsseldorf，德国'+(FM_CO.addr_ok?'':' '+fmTodo(FM_HINT.zh.addr))+'<br>电话：'+fmV('phone')+'<br>电子邮箱：'+FM_MAIL+'</p>',
 '<h3>2. 概述</h3><p>我们仅在提供本网站及处理您的咨询所必需的范围内处理个人数据。我们不使用任何分析或跟踪工具，也不使用广告 Cookie。</p>',
 '<h3>3. 网站托管与服务器日志</h3><p>本网站由'+fmV('host')+'托管。访问本网站时，系统会自动记录您的浏览器传输的信息：IP 地址、访问日期和时间、所访问的页面、来源网址以及浏览器和操作系统。</p><p>上述处理用于网站的技术交付、稳定运行和安全保障。法律依据为《通用数据保护条例》（GDPR）第6条第1款f项；我们的正当利益在于网站安全、无故障地运行。日志文件将在'+fmV('logs')+'后删除。我们已与托管服务商依据 GDPR 第28条签订数据处理协议。</p>',
-'<h3>4. 联系表单及电子邮件联系</h3><p>当您通过联系表单或电子邮件与我们联系时，我们会处理您提供的信息（姓名、电子邮箱、电话号码及留言内容），以便处理您的咨询。联系表单中填写的内容将通过电子邮件发送给我们，并同时保存在本网站的数据库中。</p><p>如您的咨询与合同或合同前措施相关，法律依据为 GDPR 第6条第1款b项；其他情况下为 GDPR 第6条第1款f项，我们的正当利益在于答复您的咨询。一旦相关数据不再为此目的所需，且不存在法定保存义务，我们将予以删除。</p>',
+'<h3>4. 联系表单及电子邮件联系</h3><p>当您通过联系表单或电子邮件与我们联系时，我们会处理您提供的信息（姓名、电子邮箱、电话号码及留言内容），以便处理您的咨询。联系表单中填写的内容将通过 FormSubmit 服务（formsubmit.co）以电子邮件形式发送给我们，本网站本身不保存这些内容。</p><p>如您的咨询与合同或合同前措施相关，法律依据为 GDPR 第6条第1款b项；其他情况下为 GDPR 第6条第1款f项，我们的正当利益在于答复您的咨询。一旦相关数据不再为此目的所需，且不存在法定保存义务，我们将予以删除。</p>',
 '<h3>5. 语言设置的保存</h3><p>您所选择的语言（德语、英语或中文）将保存在您浏览器的本地存储（localStorage）中，以便您下次访问时网站以相同语言显示。该信息仅保留在您的浏览器中，不会传输给我们。此项存储为实现您所请求的功能所必需（德国《电信与数字服务数据保护法》TDDDG 第25条第2款第2项）。您可随时通过浏览器设置将其删除。</p>',
 '<h3>6. 字体与图片</h3><p>字体和图片均直接从我们自己的服务器加载，不会与 Google 或其他第三方服务商建立连接。</p>',
 '<h3>7. 社交网络链接</h3><p>如我们链接至我们在社交网络上的主页，该等链接仅为普通链接。只有在您点击链接后，才会与相应服务商建立连接；此后适用该服务商的隐私政策。</p>',
@@ -480,7 +482,7 @@ function fmLegalContent(id){
 '<h3>1. Verantwortlicher</h3><p>Verantwortlich für die Datenverarbeitung auf dieser Website ist:<br><strong>Fastmind GmbH</strong>, Brehmstr. 56, 40239 Düsseldorf'+(FM_CO.addr_ok?'':' '+fmTodo(FM_HINT.de.addr))+'<br>Telefon: '+fmV('phone')+'<br>E-Mail: '+FM_MAIL+'</p>',
 '<h3>2. Überblick</h3><p>Wir verarbeiten personenbezogene Daten nur, soweit dies für die Bereitstellung dieser Website und die Bearbeitung Ihrer Anfragen erforderlich ist. Wir setzen keine Analyse- oder Tracking-Werkzeuge und keine Werbe-Cookies ein.</p>',
 '<h3>3. Hosting und Server-Logfiles</h3><p>Diese Website wird gehostet bei '+fmV('host')+'. Beim Aufruf der Website werden automatisch Informationen erfasst, die Ihr Browser übermittelt: IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite, Referrer-URL sowie Browser und Betriebssystem.</p><p>Die Verarbeitung dient der technischen Auslieferung, der Stabilität und der Sicherheit der Website. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt im sicheren und fehlerfreien Betrieb der Website. Die Logfiles werden nach '+fmV('logs')+' gelöscht. Mit dem Hosting-Anbieter besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO.</p>',
-'<h3>4. Kontaktformular und Kontakt per E-Mail</h3><p>Wenn Sie uns über das Kontaktformular oder per E-Mail kontaktieren, verarbeiten wir Ihre Angaben (Name, E-Mail-Adresse, Telefonnummer und Ihre Nachricht), um Ihre Anfrage zu bearbeiten. Die Eingaben aus dem Kontaktformular werden per E-Mail an uns übermittelt und zusätzlich in der Datenbank dieser Website gespeichert.</p><p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit Ihre Anfrage mit einem Vertrag oder vorvertraglichen Maßnahmen zusammenhängt, im Übrigen Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in der Beantwortung Ihrer Anfrage. Wir löschen Ihre Daten, sobald sie für die Bearbeitung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>',
+'<h3>4. Kontaktformular und Kontakt per E-Mail</h3><p>Wenn Sie uns über das Kontaktformular oder per E-Mail kontaktieren, verarbeiten wir Ihre Angaben (Name, E-Mail-Adresse, Telefonnummer und Ihre Nachricht), um Ihre Anfrage zu bearbeiten. Die Eingaben aus dem Kontaktformular werden über den Dienst FormSubmit (formsubmit.co) per E-Mail an uns übermittelt; auf dieser Website selbst werden sie nicht gespeichert.</p><p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit Ihre Anfrage mit einem Vertrag oder vorvertraglichen Maßnahmen zusammenhängt, im Übrigen Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in der Beantwortung Ihrer Anfrage. Wir löschen Ihre Daten, sobald sie für die Bearbeitung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>',
 '<h3>5. Speicherung Ihrer Spracheinstellung</h3><p>Die von Ihnen gewählte Sprache (Deutsch, Englisch oder Chinesisch) wird im lokalen Speicher Ihres Browsers (localStorage) abgelegt, damit die Website beim nächsten Besuch in derselben Sprache erscheint. Diese Information verbleibt in Ihrem Browser und wird nicht an uns übermittelt. Die Speicherung ist für die von Ihnen gewünschte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Sie können sie jederzeit über die Einstellungen Ihres Browsers löschen.</p>',
 '<h3>6. Schriftarten und Bilder</h3><p>Schriftarten und Bilder werden direkt von unserem eigenen Server geladen. Es wird dabei keine Verbindung zu Google oder anderen Drittanbietern aufgebaut.</p>',
 '<h3>7. Links zu sozialen Netzwerken</h3><p>Soweit wir auf unsere Profile in sozialen Netzwerken verlinken, handelt es sich um einfache Links. Eine Verbindung zum jeweiligen Anbieter entsteht erst, wenn Sie den Link anklicken; ab dann gelten die Datenschutzbestimmungen dieses Anbieters.</p>',
@@ -532,11 +534,21 @@ function fmLegal(id){
   
 <script>
 (function(){var f=document.getElementById("fm-mail-form");if(!f)return;
+var T={de:{ok:"Vielen Dank! Ihre Nachricht ist bei uns angekommen. Wir melden uns zeitnah.",err:"Die Nachricht konnte nicht gesendet werden. Bitte schreiben Sie an info@fast-mind.com.",busy:"Wird gesendet …"},
+en:{ok:"Thank you! Your message has reached us. We will get back to you shortly.",err:"Your message could not be sent. Please write to info@fast-mind.com.",busy:"Sending …"},
+zh:{ok:"谢谢！我们已收到您的留言，会尽快与您联系。",err:"留言发送失败，请发送邮件至 info@fast-mind.com。",busy:"正在发送…"}};
+var L=function(){return T[(typeof fmLang!=="undefined"&&T[fmLang])?fmLang:"de"];};
+var msg=document.createElement("p");msg.className="fm-form-status";msg.setAttribute("role","status");msg.setAttribute("aria-live","polite");f.appendChild(msg);
 f.addEventListener("submit",function(e){e.preventDefault();
 if(!f.reportValidity())return;
 var v=function(n){return (f.elements[n].value||"").trim();};
-var body="Name: "+v("name")+"\nE-Mail: "+v("email")+"\nTelefon: "+v("phone")+"\n\n"+v("message");
-location.href="mailto:info@fast-mind.com?subject="+encodeURIComponent("Anfrage über fast-mind.com")+"&body="+encodeURIComponent(body);});})();
+var b=f.querySelector("button[type=submit]");b.disabled=true;msg.textContent=L().busy;
+fetch("https://formsubmit.co/ajax/info@fast-mind.com",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+body:JSON.stringify({Name:v("name"),"E-Mail":v("email"),Telefon:v("phone"),Nachricht:v("message"),_subject:"Anfrage über die Fastmind-Website",_replyto:v("email"),_template:"table"})})
+.then(function(r){return r.json().then(function(j){if(!r.ok||String(j.success)!=="true")throw new Error(j.message||r.status);});})
+.then(function(){msg.textContent=L().ok;f.reset();})
+.catch(function(){msg.textContent=L().err;})
+.finally(function(){b.disabled=false;});});})();
 </script>
 </body>
 </html>
