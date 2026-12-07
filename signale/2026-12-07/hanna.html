@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fastmind Hanna Signals, 07.12.2026</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --color-bg: #F1F3F5; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+  --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+  --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280; --color-focus: #005FCC;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --color-bg: #111827; --color-surface: #1F2937; --color-text: #F3F4F6; --color-muted: #D1D5DB;
+    --color-border: #64748B; --color-heading: #ff9b55; --color-divider: #4da3ff;
+    --color-card-accent: #4da3ff; --color-card-accent-soft: rgba(77, 163, 255, 0.14); --color-missing: #9CA3AF; --color-focus: #93c5fd;
+  }
+}
+html[data-theme="light"] {
+  color-scheme: light;
+  --color-bg: #F1F3F5; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+  --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+  --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280; --color-focus: #005FCC;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #111827; --color-surface: #1F2937; --color-text: #F3F4F6; --color-muted: #D1D5DB;
+  --color-border: #64748B; --color-heading: #ff9b55; --color-divider: #4da3ff;
+  --color-card-accent: #4da3ff; --color-card-accent-soft: rgba(77, 163, 255, 0.14); --color-missing: #9CA3AF; --color-focus: #93c5fd;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--color-bg); color: var(--color-text); line-height: 1.5; }
+header { padding: 2rem 2rem 1rem; text-align: center; }
+h1, h2, .card-title { color: var(--color-heading); }
+h1 { margin: 0 0 0.4rem; font-size: 1.9rem; letter-spacing: -0.01em; }
+header p.subtitle { margin: 0; color: var(--color-muted); }
+.theme-switcher { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; }
+.theme-switcher button { border: 1px solid var(--color-border); border-radius: 999px; padding: 0.4rem 0.9rem; background: var(--color-surface); color: var(--color-text); font-size: 0.85rem; cursor: pointer; }
+.theme-switcher button[aria-pressed="true"] { border-color: var(--color-divider); box-shadow: inset 0 0 0 1px var(--color-divider); color: var(--color-heading); }
+.theme-switcher button:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+main { max-width: 900px; margin: 0 auto; padding: 1.5rem 2rem 3rem; }
+.divider { border: none; border-top: 2px solid var(--color-divider); margin: 0 0 1.5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+.card { display: flex; gap: 0.9rem; align-items: flex-start; background: var(--color-surface); border: 1px solid var(--color-border); border-left: 5px solid transparent; border-radius: 10px; padding: 1.1rem 1.25rem; text-decoration: none; color: var(--color-text); transition: box-shadow 0.15s ease, transform 0.15s ease; }
+.card.active { border-left-color: var(--color-card-accent); }
+.card.active:hover, .card.active:focus-visible { box-shadow: 0 4px 16px var(--color-card-accent-soft); transform: translateY(-2px); }
+.card.active:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.card-bar { flex: none; width: 0.5rem; align-self: stretch; border-radius: 4px; background: var(--color-card-accent); }
+.card.placeholder { cursor: default; opacity: 0.75; }
+.card.placeholder .card-bar { background: var(--color-missing); opacity: 0.4; }
+.card-body { flex: 1; min-width: 0; }
+.card-title { margin: 0 0 0.35rem; font-size: 1.05rem; font-weight: 700; }
+.card p { margin: 0; font-size: 0.88rem; color: var(--color-muted); }
+.tag { display: inline-block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.15rem 0.55rem; border-radius: 999px; background: var(--color-card-accent-soft); color: var(--color-card-accent); margin-bottom: 0.6rem; font-weight: 700; }
+.card.placeholder .tag { background: transparent; border: 1px dashed var(--color-border); color: var(--color-missing); }
+a.back { display: inline-block; margin-bottom: 1.5rem; color: var(--color-heading); text-decoration: none; font-size: 0.9rem; }
+a.back:hover { text-decoration: underline; }
+section.list h2 { font-size: 1.15rem; margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--color-border); padding-bottom: 0.4rem; }
+.portal { background: var(--color-surface); border: 1px solid var(--color-border); border-left: 4px solid var(--color-card-accent); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 0.75rem; }
+.portal a { color: var(--color-heading); font-weight: 600; text-decoration: none; }
+.portal a:hover { text-decoration: underline; }
+.portal p { margin: 0.35rem 0 0; font-size: 0.9rem; color: var(--color-text); }
+.note { font-size: 0.85rem; color: var(--color-muted); background: var(--color-card-accent-soft); border-radius: 8px; padding: 0.75rem 1rem; margin: 1.5rem 0; }
+.note strong { color: var(--color-text); }
+.table-wrap { overflow-x: auto; border: 1px solid var(--color-border); border-radius: 8px; margin-bottom: 1.5rem; }
+table.tracking { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+table.tracking caption { text-align: left; font-size: 0.78rem; color: var(--color-muted); padding: 0.6rem 1rem 0; }
+table.tracking th, table.tracking td { padding: 0.6rem 0.9rem; text-align: left; border-bottom: 1px solid var(--color-border); white-space: nowrap; }
+table.tracking thead th { background: var(--color-card-accent-soft); color: var(--color-heading); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.03em; }
+table.tracking tbody tr:last-child td { border-bottom: none; }
+table.tracking td.num { text-align: right; font-variant-numeric: tabular-nums; }
+table.tracking td.empty { color: var(--color-missing); font-style: italic; }
+table.tracking a { color: var(--color-heading); font-weight: 600; text-decoration: none; }
+table.tracking a:hover { text-decoration: underline; }
+.user-label { font-weight: 400; color: var(--color-muted); font-size: 0.6em; }
+.user-field { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; margin: .5rem 0; }
+.user-field input { padding: .35rem .5rem; border: 1px solid var(--color-border); border-radius: 6px; background: var(--color-surface); color: var(--color-text); }
+.user-field button { padding: .35rem .75rem; border: 1px solid var(--color-border); border-radius: 6px; background: var(--color-surface); color: var(--color-text); cursor: pointer; }
+details { background: var(--color-surface); border: 1px solid var(--color-border); border-left: 4px solid var(--color-card-accent); border-radius: 8px; padding: 0.6rem 1rem; margin: 0.75rem 0 1rem; font-size: 0.9rem; }
+details summary { cursor: pointer; color: var(--color-heading); font-weight: 600; }
+details summary:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+details[open] summary { margin-bottom: 0.5rem; }
+details .table-wrap { margin-bottom: 0.75rem; }
+footer { text-align: center; color: var(--color-muted); font-size: 0.8rem; padding: 2rem 0 1rem; }
+footer code { background: var(--color-card-accent-soft); padding: 0.1rem 0.35rem; border-radius: 4px; }
+@media print {
+  :root, :root:not([data-theme]), html[data-theme="light"], html[data-theme="dark"] {
+    color-scheme: light;
+    --color-bg: #FFFFFF; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+    --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+    --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280;
+  }
+  .theme-switcher { display: none !important; }
+}
+table.tracking.check th, table.tracking.check td { white-space: normal; vertical-align: top; min-width: 9rem; } a { color: var(--color-heading); overflow-wrap: anywhere; } .portal ul, .note ul { padding-left: 1.1rem; }
+</style>
+</head>
+<body>
+<header>
+<h1>Fastmind Hanna Signals</h1>
+<p class="subtitle">For Jan: signals on robotics, SKTEC fibres for concrete, Beite wastewater technology and textiles.</p>
+<div class="theme-switcher" role="group" aria-label="Display mode">
+<button type="button" data-theme-choice="light" aria-pressed="false">Light mode</button>
+<button type="button" data-theme-choice="dark" aria-pressed="false">Dark mode</button>
+</div>
+</header>
+<main>
+<hr class="divider">
+<div class="note"><ul><li><strong>Urgent:</strong> The Neusorg treatment plant (Bavaria) accepts bids with new panel aerators only until 15 December 2026.</li><li><strong>Regulation:</strong> Microplastics rules under REACH apply to short plastic fibres; the parliamentary committee has approved the change to the medical device regulation.</li><li><strong>Other fields:</strong> No new market finding for robotics and SKTEC.</li><li><strong>Context:</strong> Hanna&#39;s products and the positioning (China market access, regulation as the door to the market) are context from the document &quot;Fastmind Dual-Gateway&quot;. Everything else is publicly researched market knowledge with a source.</li></ul></div>
+<section class="list"><h2>Market signals: Robotics</h2><p>Sources checked, no new finding today.</p><ul><li><strong>Export licence from China (known since 02.12.):</strong> From 29 December 2026, exporting certain legged robots from China requires a licence (<a href="https://www.ingenieur.de/chinas-roboterbauer-wollen-auf-den-weltmarkt-jetzt-bremst-peking-den-export-25922a2a-7ad6-48da-9b7c-76958c109602/">ingenieur.de</a>).</li></ul></section>
+<section class="list"><h2>Market signals: SKTEC fibres for concrete</h2><p>Sources checked, no new finding today.</p><ul><li><strong>Checked without finding:</strong> new approvals, precast and tunnel projects with polymer macro fibres in Germany, Austria and Switzerland. The new REACH classification is listed under regulation below.</li></ul></section>
+<section class="list"><h2>Market signals: Beite wastewater technology</h2><div class="portal"><strong>1. Neusorg treatment plant (Bavaria): panel aerators and blowers</strong><ul><li><strong>New:</strong> Two tube aerators are replaced by panel aerators of 1000 × 2000 mm each, plus air pipes and blowers (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-neusorg-ba-2-belebungsbecken-und-n-5c24d5d51d">tendigo</a>).</li><li><strong>Scope:</strong> The equipment is part of the construction works for the aeration and secondary clarification tanks (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-neusorg-ba-2-belebungsbecken-und-n-5c24d5d51d">tendigo</a>).</li><li><strong>Deadline:</strong> Bids until 15 December 2026, 11:00; works from 22 March to 29 October 2027 (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-neusorg-ba-2-belebungsbecken-und-n-5c24d5d51d">tendigo</a>).</li><li><strong>Evaluation:</strong> Price is the only criterion (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-neusorg-ba-2-belebungsbecken-und-n-5c24d5d51d">tendigo</a>).</li><li><strong>Relevance for Hanna (Beite):</strong> A small aerator package that can only be reached through a German construction firm.</li><li><strong>Option:</strong> Offer bidding construction firms Beite panel aerators with data sheet and CE documents at short notice.</li><li><strong>Strategic question:</strong> yes.</li></ul></div><p><strong>Status of known topics</strong></p><ul><li><strong>Roetgen (known since 16.11.):</strong> Two rotor aerators and two mixers are renewed, deadline 15 December 2026, 10:00 (<a href="https://tendigo.de/ausschreibung/dr-modernisierung-der-belebungsbecken-der-klaeranlage-roetge-ddb2afeba2">tendigo</a>).</li><li><strong>Roetgen, conditions:</strong> Price is the only criterion, alternative bids are excluded (<a href="https://tendigo.de/ausschreibung/dr-modernisierung-der-belebungsbecken-der-klaeranlage-roetge-ddb2afeba2">tendigo</a>).</li><li><strong>Treuen (known since 30.11.):</strong> Blower station and four mixers, deadline 12 January 2027 (<a href="https://tendigo.de/ausschreibung/klaeranlage-treuen-neubau-geblaesestation-los-1-ersatzneubau-568cb637a2">tendigo</a>).</li><li><strong>Giessen (known since 27.11.):</strong> Membrane panel aerators, deadline 12 January 2027 (<a href="https://tendigo.de/ausschreibung/optimierung-belueftung-biologie-bb2-ba-14-2-technische-fba4a25f92">tendigo</a>).</li><li><strong>Mertesheim (known since 04.12.):</strong> Mixer and membrane aerators, deadline 14 January 2027 (<a href="https://tendigo.de/ausschreibung/sanierung-der-klaeranlage-eistal-west-in-mertesheim-los-46770b9bd3">tendigo</a>).</li><li><strong>Rott am Inn (known since 04.12.):</strong> Mixers, aerators and blowers, deadline 19 January 2027 (<a href="https://tendigo.de/ausschreibung/ertuechtigung-der-klaeranlage-rott-a-inn-73b431dfcd">tendigo</a>).</li></ul></section>
+<section class="list"><h2>Market signals: Textiles (side field)</h2><div class="portal"><strong>1. Definitive EU anti-dumping duties on PET spunbond from China</strong><ul><li><strong>New:</strong> The EU imposes definitive duties of 39.8 to 48.1 percent for five years (<a href="https://agenceurope.eu/en/bulletin/article/13972/11/european-commission-imposes-definitive-anti-dumping-duties-on-textile-material-from-china">Agence Europe</a>).</li><li><strong>In force:</strong> The measures have applied since 31 October 2026 (<a href="https://technicaltextiles.in/eu-imposes-definitive-anti-dumping-duties-on-chinese-pet-spunbond-imports/">Technical Textiles</a>).</li><li><strong>Use:</strong> The nonwoven serves among other things as a carrier for waterproofing in construction, for example on roofs (<a href="https://agenceurope.eu/en/bulletin/article/13972/11/european-commission-imposes-definitive-anti-dumping-duties-on-textile-material-from-china">Agence Europe</a>).</li><li><strong>Relevance for Hanna:</strong> Anyone sourcing this nonwoven from China has to include the duty in the calculation.</li><li><strong>Option:</strong> Clarify the duty position with construction and textile customers before any sourcing offer.</li><li><strong>Strategic question:</strong> no.</li></ul></div></section>
+<section class="list"><h2>Regulation and compliance update</h2><ul><li><strong>REACH, microplastics and fibres:</strong> Fibre-like plastic particles up to 15 mm long with a length-to-diameter ratio above 3 fall under the definition (<a href="https://www.useforesight.io/guides/eu-microplastics-restriction">Foresight</a>).</li><li><strong>REACH, new guide:</strong> The European Chemicals Agency published version 2.0 on 2 December 2026; the next reporting deadline is 31 May 2027 (<a href="https://team-mastery.eu/microplastics-version-2-0-of-the-explanatory-guide-on-the-reach-restriction-annex-xvii-entry-78-is-out/">Team Mastery</a>).</li><li><strong>REACH, exemption for solid matrices:</strong> From 22 June 2028 it only applies where the end use lasts at least one year (<a href="https://team-mastery.eu/microplastics-version-2-0-of-the-explanatory-guide-on-the-reach-restriction-annex-xvii-entry-78-is-out/">Team Mastery</a>).</li><li><strong>Meaning for SKTEC:</strong> Long macro fibres are above the length threshold, short micro fibres may be covered; the fibre length belongs in front of every offer.</li><li><strong>EU MDR, simplification:</strong> The health committee approved it on 3 December 2026 (<a href="https://insights.citeline.com/medtech-insight/policy-and-regulation/eu/eu-gets-nearer-to-mdrivdr-trilogues-after-sant-committees-green-light-NVJIIOA7SRB6ZIPCSS72YXC4JU/">Citeline</a>).</li><li><strong>Plenary:</strong> The indicative date is 14 December 2026; the amendment is not yet law (<a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)">European Parliament</a>).</li><li><strong>CE, Machinery Regulation (known since 02.10.):</strong> The first list of standards was announced for December and might still be missing on 20 January 2027 (<a href="https://www.procoa.de/aktuelles/mvo-und-harmonisierte-normen.php">proCoA, as of 5 November</a>).</li><li><strong>German Supply Chain Act:</strong> no new evidence.</li></ul></section>
+<section class="list"><h2>Business field check</h2><div class="table-wrap"><table class="tracking check"><thead><tr><th>Sector</th><th>Market opportunity</th><th>Market challenge</th><th>The Fastmind lever</th></tr></thead><tbody><tr><td>Green energy</td><td><strong>confirmed:</strong> In 2025, grid connection requests for battery storage totalled about 574 GW (<a href="https://battery-news.de/2026/12/04/574-gigawatt-angefragt-54-gigawatt-zugesagt-was-das-netzanschlusspaket-fuer-batteriespeicher-aendern-koennte/">Battery-News</a>)</td><td><strong>confirmed:</strong> New connection rules require grid-forming storage from 10 MW in the high-voltage grid (<a href="https://press.news/cs/article/257204-neue-anschlussregeln-veroeffentlicht-handlungsbedarf-fuer-netzanschluesse-batteriespeicher-und-zertifizierungsprozesse">TÜV NORD</a>)</td><td><strong>adjusted:</strong> The check must also cover the changed certification steps and transition periods (<a href="https://press.news/cs/article/257204-neue-anschlussregeln-veroeffentlicht-handlungsbedarf-fuer-netzanschluesse-batteriespeicher-und-zertifizierungsprozesse">TÜV NORD</a>)</td></tr><tr><td>Emission reduction</td><td><strong>confirmed:</strong> Municipalities are renewing aeration (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-neusorg-ba-2-belebungsbecken-und-n-5c24d5d51d">tendigo</a>)</td><td><strong>adjusted:</strong> Price decides the award (<a href="https://tendigo.de/ausschreibung/dr-modernisierung-der-belebungsbecken-der-klaeranlage-roetge-ddb2afeba2">tendigo</a>)</td><td class="empty">no new evidence</td></tr><tr><td>Fibre innovation</td><td class="empty">no new evidence</td><td><strong>adjusted:</strong> Besides approval, microplastics rules apply to short fibres (<a href="https://www.useforesight.io/guides/eu-microplastics-restriction">Foresight</a>)</td><td class="empty">no new evidence</td></tr><tr><td>Pipeline systems</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr><tr><td>Maritime technologies</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr><tr><td>Medical devices</td><td class="empty">no new evidence</td><td><strong>adjusted:</strong> The MDR amendment has passed committee but is not yet law (<a href="https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404(COD)">European Parliament</a>)</td><td class="empty">no new evidence</td></tr></tbody></table></div></section>
+<section class="list"><h2>Ideas for approaching customers</h2><ul><li><strong>&quot;Aerators by 15 December&quot;:</strong> Send construction firms interested in Neusorg a ready aerator data sheet as a supply offer.</li><li><strong>&quot;How long is your fibre?&quot;:</strong> Show precast plants that fibre length helps decide whether microplastics duties apply.</li><li><strong>&quot;Equivalent, with proof&quot;:</strong> Give mechanical engineering contractors the Beite documents in advance so they can use the product in price-based awards.</li></ul></section>
+<section class="list"><h2>Strategic question</h2><p>How can Chinese manufacturers and organisations (robotics, fibres for concrete, wastewater technology) make product approval for the European market more efficient and economical?</p><ul><li><strong>Wastewater:</strong> The economical route is to supply a German bidder, because price is the only criterion in Neusorg (<a href="https://tendigo.de/ausschreibung/ertuechtigung-klaeranlage-neusorg-ba-2-belebungsbecken-und-n-5c24d5d51d">tendigo</a>).</li><li><strong>Fibres:</strong> Manufacturers should fix fibre lengths early, because fibres up to 15 mm can fall under the microplastics definition (<a href="https://www.useforesight.io/guides/eu-microplastics-restriction">Foresight</a>).</li><li><strong>Robotics:</strong> Manufacturers should not wait for the list of standards and should demonstrate the requirements of the Machinery Regulation directly (<a href="https://www.procoa.de/aktuelles/mvo-und-harmonisierte-normen.php">proCoA</a>).</li></ul></section>
+<section class="list"><h2>Recommendations to Jan</h2><ul><li><strong>Recommendation:</strong> pursue Neusorg only if a suitable Beite data sheet and a bidding construction firm are ready this week, because the deadline ends on 15 December 2026.</li><li><strong>Recommendation:</strong> ask the SKTEC manufacturer for length and diameter of all offered fibres, because the REACH duties depend on them.</li><li><strong>Recommendation:</strong> point out the Chinese export licence to robotics contacts interested in heavy legged robots before 29 December 2026, because it can shift delivery dates.</li></ul></section>
+<section class="list"><h2>Sources read</h2><ul><li>tendigo.de</li><li>ingenieur.de, procoa.de</li><li>useforesight.io, team-mastery.eu</li><li>insights.citeline.com, oeil.europarl.europa.eu</li><li>agenceurope.eu, technicaltextiles.in</li><li>battery-news.de, press.news</li></ul></section>
+</main>
+<footer>Fastmind Hanna Signals · As of 07.12.2026</footer>
+<script>
+(() => {
+  const root = document.documentElement;
+  const buttons = [...document.querySelectorAll('[data-theme-choice]')];
+  const systemPreference = window.matchMedia('(prefers-color-scheme: dark)');
+  let userChoice = null;
+  const updateButtons = () => {
+    buttons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(userChoice !== null && button.dataset.themeChoice === userChoice));
+    });
+  };
+  const applyUserChoice = (theme) => { userChoice = theme; root.dataset.theme = theme; updateButtons(); };
+  buttons.forEach((button) => { button.addEventListener('click', () => applyUserChoice(button.dataset.themeChoice)); });
+  systemPreference.addEventListener('change', () => { if (userChoice === null) root.removeAttribute('data-theme'); });
+  root.removeAttribute('data-theme');
+  updateButtons();
+})();
+</script>
+</body>
+</html>
