@@ -1,0 +1,26 @@
+# Ti5 Robot (Ti5 Robot Technology (Shanghai) Co., Ltd.)
+
+> Shanghai-based maker of robot hardware: joint modules, a robot hand, lightweight arms and humanoid robots. Enquiries, offers and contact in Europe: Fastmind GmbH, Düsseldorf, sales representative of Ti5 and operator of this website.
+
+## Applications
+- [Joints for robots built in your lab](https://fastmind-edu.com/ti5/applications/robot-joints/): Labs and start-ups building humanoid or legged robots: complete joint modules for head, arms, waist and legs.
+- [Grasping and manipulation research](https://fastmind-edu.com/ti5/applications/grasping/): Labs that want to grasp with five fingers: a robot hand with six drives at 480 g.
+- [Humanoids for research and teaching](https://fastmind-edu.com/ti5/applications/humanoid-research/): Labs that need a full-size humanoid platform for research on embodied intelligence and for collecting training data.
+
+## Products
+- [Lite-1 joint modules](https://fastmind-edu.com/ti5/products/lite-1/): Five sizes from 40 to 80 mm: motor, strain-wave gear, two encoders and driver in one housing.
+- [PRO and PRO-S joint modules](https://fastmind-edu.com/ti5/products/pro/): Larger joints from 40 to 170 mm outer diameter, with peak torques up to 800 N·m in Ti5’s quick selection list.
+- [Cool Hand robot hand](https://fastmind-edu.com/ti5/products/cool-hand/): Five fingers, six drives, 480 g: a bionic hand for research on grasping.
+- [Humanoid robots](https://fastmind-edu.com/ti5/products/humanoids/): The T170 line as a reference platform and further models, equipped to your specification.
+
+## Sales representative in Europe
+- [Fastmind GmbH, Düsseldorf](https://fastmind-edu.com/en/): enquiries, offers and contact for Europe. Brehmstraße 56, 40239 Düsseldorf, Germany. Phone 0049 211 51369108, e-mail info@fast-mind.com. Commercial register HRB 71235, Amtsgericht Düsseldorf, VAT ID DE293160934.
+
+## More
+- [Quality and proof](https://fastmind-edu.com/ti5/quality/)
+- [Company](https://fastmind-edu.com/ti5/about/)
+- [Enquiry to Fastmind](https://fastmind-edu.com/ti5/contact/): describe your robot, the product and the documents you need; Fastmind answers in English, German or Chinese and agrees the selection with Ti5.
+
+## Other languages
+- German: https://fastmind-edu.com/ti5/de/
+- Chinese: https://fastmind-edu.com/ti5/zh/
