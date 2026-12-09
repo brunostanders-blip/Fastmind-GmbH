@@ -1,0 +1,25 @@
+# HuaXiang Robotics (华翔智行)
+
+> HuaXiang Robotics in Shenzhen supplies robots for transport, outdoor sweeping and inspection from several makers, with planning, commissioning and maintenance from one partner. Enquiries, offers and contact in Europe: Fastmind GmbH, Düsseldorf, sales representative of HuaXiang Robotics and operator of this website.
+
+## Applications
+- [Moving loads through buildings](https://fastmind-edu.com/huaxiang/applications/transport/): Facility services, logistics, hospitals and hotels: robots that carry loads of about 100 or 300 kg between areas and floors.
+- [Sweeping outdoor areas on private grounds](https://fastmind-edu.com/huaxiang/applications/outdoor-cleaning/): Industrial parks, logistics yards and campuses: robots that sweep large paved areas on their own.
+- [Inspection and patrol at industrial sites](https://fastmind-edu.com/huaxiang/applications/inspection/): Energy, industry and large sites: quadruped robots that walk inspection rounds and report anomalies early.
+
+## Products
+- [Transport robots S100 and S300](https://fastmind-edu.com/huaxiang/products/transport-robots/): Load robots for about 100 and 300 kg that use lifts and dock precisely at shelves and carts.
+- [Outdoor sweeping robots C1200 and C1800](https://fastmind-edu.com/huaxiang/products/outdoor-sweepers/): Autonomous sweepers for large paved areas, with sweeping widths of 1.2 and up to 1.8 m.
+- [Quadruped robots for inspection](https://fastmind-edu.com/huaxiang/products/quadrupeds/): Four-legged robots with sensor payloads and an inspection platform that warns early.
+
+## Sales representative in Europe
+- [Fastmind GmbH, Düsseldorf](https://fastmind-edu.com/en/): enquiries, offers and contact for Europe. Brehmstraße 56, 40239 Düsseldorf, Germany. Phone 0049 211 51369108, e-mail info@fast-mind.com. Commercial register HRB 71235, Amtsgericht Düsseldorf, VAT ID DE293160934.
+
+## More
+- [Quality and proof](https://fastmind-edu.com/huaxiang/quality/)
+- [Company](https://fastmind-edu.com/huaxiang/about/)
+- [Enquiry to Fastmind](https://fastmind-edu.com/huaxiang/contact/): describe your site, the robot and the documents you need; Fastmind answers in English, German or Chinese and agrees the selection with HuaXiang.
+
+## Other languages
+- German: https://fastmind-edu.com/huaxiang/de/
+- Chinese: https://fastmind-edu.com/huaxiang/zh/
